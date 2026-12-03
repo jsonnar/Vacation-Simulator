@@ -52,7 +52,10 @@ Shader "OwlchemyVR/BotFace_NoShadowCaster" {
                 // mouth: a sine wave across the mouth, pinched towards its ends, driven by the voice volume
                 float pinch = saturate(sin(i.uv1.z * (_MouthPinchDist + 3.1415) - _MouthPinchDist * 0.5) * _MouthPinchFade);
                 float wave = sin(i.uv1.z * _Frequency * 6.0 + _Time.x * _SlideAutomatically) * _Volume * _OverallAmplitude;
-                fixed4 mouth = tex2D(_MouthTex, i.uv1.zw + _MouthOffset.xy + float2(0, pinch * wave * 0.1));
+                float2 mouthUV = i.uv1.zw + _MouthOffset.xy + float2(0, pinch * wave * 0.1);
+                fixed4 mouth = tex2D(_MouthTex, mouthUV);
+                // (the clamped texture would smear its edge pixels across the screen outside 0..1: no mouth there)
+                mouth.a *= all(mouthUV >= 0 && mouthUV <= 1) ? 1.0 : 0.0;
                 // background: scrolling texture tinted by a vertical gradient
                 fixed4 bg = tex2D(_MainTex, i.uv0.xy + float2(0, _Time.x * _Scroll));
                 fixed3 c = bg.rgb * lerp(_BottomColor.rgb, _TopColor.rgb, i.uv0.y);
