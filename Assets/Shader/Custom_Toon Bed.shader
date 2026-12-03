@@ -18,6 +18,7 @@ Shader "Custom/Toon Bed" {
         CGPROGRAM
         #pragma surface ToonSurf OwlToon finalcolor:ToonFinal exclude_path:deferred exclude_path:prepass
         #pragma target 3.0
+        #pragma multi_compile __ OCEAN_REGION_LOCAL
         #define TOON_DISNEY
         #include "Assets/Shader/OwlchemyToon.cginc"
         ENDCG

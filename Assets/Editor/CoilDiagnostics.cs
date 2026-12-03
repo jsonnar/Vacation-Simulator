@@ -6,6 +6,34 @@ using UnityEngine;
 // Temporary diagnostics for the decompiled project (safe to delete).
 public static class CoilDiagnostics
 {
+    // A full-screen tint comes from something drawn at (or around) the eye: list every enabled renderer whose bounds
+    // touch the camera, plus every camera image effect.
+    [MenuItem("Tools/COIL/List renderers around camera (Play mode)")]
+    private static void ListRenderersAroundCamera()
+    {
+        var sb = new StringBuilder("[COIL] Renderers around the camera\n");
+        Camera cam = Camera.main;
+        if (cam == null) foreach (var c in Camera.allCameras) if (c.stereoTargetEye != StereoTargetEyeMask.None) { cam = c; break; }
+        if (cam == null) { Debug.Log("[COIL] no camera found (enter Play mode first)"); return; }
+        Vector3 eye = cam.transform.position;
+        sb.AppendLine($"camera: {cam.name} at {eye}");
+        foreach (var mb in cam.GetComponents<MonoBehaviour>())
+            if (mb != null && mb.enabled) sb.AppendLine($"  camera component: {mb.GetType().FullName}");
+        foreach (var r in Object.FindObjectsOfType<Renderer>())
+        {
+            if (!r.enabled || !r.gameObject.activeInHierarchy) continue;
+            Bounds b = r.bounds;
+            b.Expand(0.3f);
+            if (!b.Contains(eye)) continue;
+            var path = r.transform.name;
+            for (var t = r.transform.parent; t != null; t = t.parent) path = t.name + "/" + path;
+            foreach (var m in r.sharedMaterials)
+                if (m != null)
+                    sb.AppendLine($"  {path}  [{r.GetType().Name}, layer {LayerMask.LayerToName(r.gameObject.layer)}, size {r.bounds.size}]  material '{m.name}'  shader '{m.shader.name}'  queue {m.renderQueue}");
+        }
+        Debug.Log(sb.ToString());
+    }
+
     // Prefabs, scenes, controllers and ScriptableObject assets imported while the decompiled scripts did not compile
     // cached references to their components as unresolvable; a forced reimport rebuilds those import results.
     [MenuItem("Tools/COIL/Reimport all script-bearing assets")]

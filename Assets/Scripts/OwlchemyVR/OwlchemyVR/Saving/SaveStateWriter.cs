@@ -137,9 +137,9 @@ namespace OwlchemyVR.Saving
             writer.Write(SaveStateFileData.FileTag);
             writer.Write(1);
             long position = writer.BaseStream.Position;
-            writer.Write(0);
-            writer.Write(0);
-            writer.Write(0);
+            writer.Write(0L); // (Int64 offsets of the names lists, patched by WriteNamesLists)
+            writer.Write(0L); // (Int64 offsets of the names lists, patched by WriteNamesLists)
+            writer.Write(0L); // (Int64 offsets of the names lists, patched by WriteNamesLists)
             return position;
         }
 
@@ -439,7 +439,7 @@ namespace OwlchemyVR.Saving
                 {
                     long position = writer.BaseStream.Position;
                     writer.Write(GetDataNameIndex(item.Name));
-                    writer.Write(101);
+                    writer.Write((short)101);
                     if (WriteObject(value, writer, item.Name))
                     {
                         num2++;
@@ -468,7 +468,7 @@ namespace OwlchemyVR.Saving
                 {
                     long position = writer.BaseStream.Position;
                     writer.Write(GetDataNameIndex(item.Name));
-                    writer.Write(100);
+                    writer.Write((short)100);
                     if (WriteObject(value, writer, item.Name))
                     {
                         num2++;

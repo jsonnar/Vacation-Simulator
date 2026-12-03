@@ -45,6 +45,8 @@ float4 _EnvironmentFogParams;
 float _WaterGlobalAlpha;
 float4x4 _WorldToMapspace;
 sampler2D _TintTexture;
+float3 _LocalizedFogCenter;
+float3 _LocalizedFogExtents;
 
 struct Input
 {
@@ -160,7 +162,15 @@ void ToonFinal(Input IN, SurfaceOutput o, inout fixed4 color)
     float2 w = map * _WaterParams.z + _Time.x * 36.5;
     float wave = (sin(w.x) + cos(w.y)) * 0.25 + 0.5;
     float waterHeight = wave * _WaterParams.y * 0.5 + _WaterParams.x;
+#ifdef OCEAN_REGION_LOCAL
+    // localized fog (e.g. a hot tub): only inside the box, with depth measured from its top
+    float3 boxOut = abs(wp - _LocalizedFogCenter) - _LocalizedFogExtents;
+    float boxDist = length(max(boxOut, 0)) + min(max(boxOut.x, max(boxOut.y, boxOut.z)), 0);
+    float inside = boxDist <= 0.000001 ? 1.0 : 0.0;
+    float depth = inside * min(f * -_EnvironmentFogParams.w, wp.y - (_LocalizedFogCenter.y + _LocalizedFogExtents.y));
+#else
     float depth = min(wp.y < waterHeight ? f * -_EnvironmentFogParams.w : 99999.0, wp.y - waterHeight);
+#endif
     float maskF = _EnvironmentFogParams.z > 0 ? saturate(f / _EnvironmentFogParams.z) : (f > 0 ? 1.0 : 0.0);
     float amount = min(ToonSmooth01(maskF), ToonSmooth01(saturate(depth * -999.9999)));
     if (amount <= 0) return;

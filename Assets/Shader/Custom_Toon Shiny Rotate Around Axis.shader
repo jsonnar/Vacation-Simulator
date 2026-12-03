@@ -28,6 +28,7 @@ Shader "Custom/Toon Shiny Rotate Around Axis" {
         CGPROGRAM
         #pragma surface ToonSurf OwlToon finalcolor:ToonFinal exclude_path:deferred exclude_path:prepass
         #pragma target 3.0
+        #pragma multi_compile __ OCEAN_REGION_LOCAL
         #define TOON_SPECULAR
         #define TOON_SPEC_MASK
         #define TOON_RIM
