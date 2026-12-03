@@ -56,6 +56,7 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 float2 texcoord : TEXCOORD;
                 float3 texcoord1 : TEXCOORD1;
                 float3 texcoord2 : TEXCOORD2;
+                float3 texcoord3 : TEXCOORD3;
                 float4 texcoord5 : TEXCOORD5;
                 float4 texcoord6 : TEXCOORD6;
             };
@@ -80,7 +81,15 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 tmp0.z = dot(v.normal.xyz, unity_WorldToObject._m02_m12_m22);
                 tmp0.w = dot(tmp0.xyz, tmp0.xyz);
                 tmp0.w = rsqrt(tmp0.w);
-                o.texcoord1.xyz = tmp0.www * tmp0.xyz;
+                tmp0.xyz = tmp0.www * tmp0.xyz;
+                o.texcoord1.xyz = tmp0.xyz;
+                tmp0.w = tmp0.y * tmp0.y;
+                tmp0.w = tmp0.x * tmp0.x + -tmp0.w;
+                tmp1 = tmp0.yzzx * tmp0.xyzz;
+                tmp0.x = dot(unity_SHBr, tmp1);
+                tmp0.y = dot(unity_SHBg, tmp1);
+                tmp0.z = dot(unity_SHBb, tmp1);
+                o.texcoord3.xyz = unity_SHC.xyz * tmp0.www + tmp0.xyz;
                 o.texcoord5 = float4(0.0, 0.0, 0.0, 0.0);
                 o.texcoord6 = float4(0.0, 0.0, 0.0, 0.0);
                 return o;
@@ -105,6 +114,7 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 float4 tmp8;
                 float4 tmp9;
                 float4 tmp10;
+                float4 tmp11;
                 tmp0.xyz = _WorldSpaceCameraPos - inp.texcoord2.xyz;
                 tmp0.w = dot(tmp0.xyz, tmp0.xyz);
                 tmp0.w = rsqrt(tmp0.w);
@@ -122,69 +132,102 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 tmp2.xyz = _Color.xyz * tmp3.xyz + tmp2.xyz;
                 tmp1.w = unity_ProbeVolumeParams.x == 1.0;
                 if (tmp1.w) {
-                    tmp1.w = unity_ProbeVolumeParams.y == 1.0;
+                    tmp2.w = unity_ProbeVolumeParams.y == 1.0;
                     tmp3.xyz = inp.texcoord2.yyy * unity_ProbeVolumeWorldToObject._m01_m11_m21;
                     tmp3.xyz = unity_ProbeVolumeWorldToObject._m00_m10_m20 * inp.texcoord2.xxx + tmp3.xyz;
                     tmp3.xyz = unity_ProbeVolumeWorldToObject._m02_m12_m22 * inp.texcoord2.zzz + tmp3.xyz;
                     tmp3.xyz = tmp3.xyz + unity_ProbeVolumeWorldToObject._m03_m13_m23;
-                    tmp3.xyz = tmp1.www ? tmp3.xyz : inp.texcoord2.xyz;
+                    tmp3.xyz = tmp2.www ? tmp3.xyz : inp.texcoord2.xyz;
                     tmp3.xyz = tmp3.xyz - unity_ProbeVolumeMin;
                     tmp3.yzw = tmp3.xyz * unity_ProbeVolumeSizeInv;
-                    tmp1.w = tmp3.y * 0.25 + 0.75;
-                    tmp2.w = unity_ProbeVolumeParams.z * 0.5 + 0.75;
-                    tmp3.x = max(tmp1.w, tmp2.w);
+                    tmp2.w = tmp3.y * 0.25 + 0.75;
+                    tmp3.y = unity_ProbeVolumeParams.z * 0.5 + 0.75;
+                    tmp3.x = max(tmp2.w, tmp3.y);
                     tmp3 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp3.xzw);
                 } else {
                     tmp3 = float4(1.0, 1.0, 1.0, 1.0);
                 }
-                tmp1.w = saturate(dot(tmp3, unity_OcclusionMaskSelector));
-                tmp2.w = dot(-tmp1.xyz, inp.texcoord1.xyz);
-                tmp2.w = tmp2.w + tmp2.w;
-                tmp3.xyz = inp.texcoord1.xyz * -tmp2.www + -tmp1.xyz;
-                tmp4.xyz = tmp1.www * _LightColor0.xyz;
+                tmp2.w = saturate(dot(tmp3, unity_OcclusionMaskSelector));
+                tmp3.x = dot(-tmp1.xyz, inp.texcoord1.xyz);
+                tmp3.x = tmp3.x + tmp3.x;
+                tmp3.xyz = inp.texcoord1.xyz * -tmp3.xxx + -tmp1.xyz;
+                tmp4.xyz = tmp2.www * _LightColor0.xyz;
+                if (tmp1.w) {
+                    tmp1.w = unity_ProbeVolumeParams.y == 1.0;
+                    tmp5.xyz = inp.texcoord2.yyy * unity_ProbeVolumeWorldToObject._m01_m11_m21;
+                    tmp5.xyz = unity_ProbeVolumeWorldToObject._m00_m10_m20 * inp.texcoord2.xxx + tmp5.xyz;
+                    tmp5.xyz = unity_ProbeVolumeWorldToObject._m02_m12_m22 * inp.texcoord2.zzz + tmp5.xyz;
+                    tmp5.xyz = tmp5.xyz + unity_ProbeVolumeWorldToObject._m03_m13_m23;
+                    tmp5.xyz = tmp1.www ? tmp5.xyz : inp.texcoord2.xyz;
+                    tmp5.xyz = tmp5.xyz - unity_ProbeVolumeMin;
+                    tmp5.yzw = tmp5.xyz * unity_ProbeVolumeSizeInv;
+                    tmp1.w = tmp5.y * 0.25;
+                    tmp2.w = unity_ProbeVolumeParams.z * 0.5;
+                    tmp3.w = -unity_ProbeVolumeParams.z * 0.5 + 0.25;
+                    tmp1.w = max(tmp1.w, tmp2.w);
+                    tmp5.x = min(tmp3.w, tmp1.w);
+                    tmp6 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp5.xzw);
+                    tmp7.xyz = tmp5.xzw + float3(0.25, 0.0, 0.0);
+                    tmp7 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp7.xyz);
+                    tmp5.xyz = tmp5.xzw + float3(0.5, 0.0, 0.0);
+                    tmp5 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp5.xyz);
+                    tmp8.xyz = inp.texcoord1.xyz;
+                    tmp8.w = 1.0;
+                    tmp6.x = dot(tmp6, tmp8);
+                    tmp6.y = dot(tmp7, tmp8);
+                    tmp6.z = dot(tmp5, tmp8);
+                } else {
+                    tmp5.xyz = inp.texcoord1.xyz;
+                    tmp5.w = 1.0;
+                    tmp6.x = dot(unity_SHAr, tmp5);
+                    tmp6.y = dot(unity_SHAg, tmp5);
+                    tmp6.z = dot(unity_SHAb, tmp5);
+                }
+                tmp5.xyz = tmp6.xyz + inp.texcoord3.xyz;
+                tmp5.xyz = max(tmp5.xyz, float3(0.0, 0.0, 0.0));
                 tmp1.w = unity_SpecCube0_ProbePosition.w > 0.0;
                 if (tmp1.w) {
                     tmp1.w = dot(tmp3.xyz, tmp3.xyz);
                     tmp1.w = rsqrt(tmp1.w);
-                    tmp5.xyz = tmp1.www * tmp3.xyz;
-                    tmp6.xyz = unity_SpecCube0_BoxMax.xyz - inp.texcoord2.xyz;
-                    tmp6.xyz = tmp6.xyz / tmp5.xyz;
-                    tmp7.xyz = unity_SpecCube0_BoxMin.xyz - inp.texcoord2.xyz;
-                    tmp7.xyz = tmp7.xyz / tmp5.xyz;
-                    tmp8.xyz = tmp5.xyz > float3(0.0, 0.0, 0.0);
-                    tmp6.xyz = tmp8.xyz ? tmp6.xyz : tmp7.xyz;
-                    tmp1.w = min(tmp6.y, tmp6.x);
-                    tmp1.w = min(tmp6.z, tmp1.w);
-                    tmp6.xyz = inp.texcoord2.xyz - unity_SpecCube0_ProbePosition.xyz;
-                    tmp5.xyz = tmp5.xyz * tmp1.www + tmp6.xyz;
+                    tmp6.xyz = tmp1.www * tmp3.xyz;
+                    tmp7.xyz = unity_SpecCube0_BoxMax.xyz - inp.texcoord2.xyz;
+                    tmp7.xyz = tmp7.xyz / tmp6.xyz;
+                    tmp8.xyz = unity_SpecCube0_BoxMin.xyz - inp.texcoord2.xyz;
+                    tmp8.xyz = tmp8.xyz / tmp6.xyz;
+                    tmp9.xyz = tmp6.xyz > float3(0.0, 0.0, 0.0);
+                    tmp7.xyz = tmp9.xyz ? tmp7.xyz : tmp8.xyz;
+                    tmp1.w = min(tmp7.y, tmp7.x);
+                    tmp1.w = min(tmp7.z, tmp1.w);
+                    tmp7.xyz = inp.texcoord2.xyz - unity_SpecCube0_ProbePosition.xyz;
+                    tmp6.xyz = tmp6.xyz * tmp1.www + tmp7.xyz;
                 } else {
-                    tmp5.xyz = tmp3.xyz;
+                    tmp6.xyz = tmp3.xyz;
                 }
-                tmp5 = UNITY_SAMPLE_TEXCUBE_SAMPLER(unity_SpecCube0, unity_SpecCube0, float4(tmp5.xyz, 6.0));
-                tmp1.w = tmp5.w - 1.0;
+                tmp6 = UNITY_SAMPLE_TEXCUBE_SAMPLER(unity_SpecCube0, unity_SpecCube0, float4(tmp6.xyz, 6.0));
+                tmp1.w = tmp6.w - 1.0;
                 tmp1.w = unity_SpecCube0_HDR.w * tmp1.w + 1.0;
                 tmp1.w = log(tmp1.w);
                 tmp1.w = tmp1.w * unity_SpecCube0_HDR.y;
                 tmp1.w = pow(2.0, tmp1.w);
                 tmp1.w = tmp1.w * unity_SpecCube0_HDR.x;
-                tmp6.xyz = tmp5.xyz * tmp1.www;
+                tmp7.xyz = tmp6.xyz * tmp1.www;
                 tmp2.w = unity_SpecCube0_BoxMin.w < 0.99999;
                 if (tmp2.w) {
                     tmp2.w = unity_SpecCube1_ProbePosition.w > 0.0;
                     if (tmp2.w) {
                         tmp2.w = dot(tmp3.xyz, tmp3.xyz);
                         tmp2.w = rsqrt(tmp2.w);
-                        tmp7.xyz = tmp2.www * tmp3.xyz;
-                        tmp8.xyz = unity_SpecCube1_BoxMax.xyz - inp.texcoord2.xyz;
-                        tmp8.xyz = tmp8.xyz / tmp7.xyz;
-                        tmp9.xyz = unity_SpecCube1_BoxMin.xyz - inp.texcoord2.xyz;
-                        tmp9.xyz = tmp9.xyz / tmp7.xyz;
-                        tmp10.xyz = tmp7.xyz > float3(0.0, 0.0, 0.0);
-                        tmp8.xyz = tmp10.xyz ? tmp8.xyz : tmp9.xyz;
-                        tmp2.w = min(tmp8.y, tmp8.x);
-                        tmp2.w = min(tmp8.z, tmp2.w);
-                        tmp8.xyz = inp.texcoord2.xyz - unity_SpecCube1_ProbePosition.xyz;
-                        tmp3.xyz = tmp7.xyz * tmp2.www + tmp8.xyz;
+                        tmp8.xyz = tmp2.www * tmp3.xyz;
+                        tmp9.xyz = unity_SpecCube1_BoxMax.xyz - inp.texcoord2.xyz;
+                        tmp9.xyz = tmp9.xyz / tmp8.xyz;
+                        tmp10.xyz = unity_SpecCube1_BoxMin.xyz - inp.texcoord2.xyz;
+                        tmp10.xyz = tmp10.xyz / tmp8.xyz;
+                        tmp11.xyz = tmp8.xyz > float3(0.0, 0.0, 0.0);
+                        tmp9.xyz = tmp11.xyz ? tmp9.xyz : tmp10.xyz;
+                        tmp2.w = min(tmp9.y, tmp9.x);
+                        tmp2.w = min(tmp9.z, tmp2.w);
+                        tmp9.xyz = inp.texcoord2.xyz - unity_SpecCube1_ProbePosition.xyz;
+                        tmp3.xyz = tmp8.xyz * tmp2.www + tmp9.xyz;
                     }
                     tmp3 = UNITY_SAMPLE_TEXCUBE_SAMPLER(unity_SpecCube0, unity_SpecCube0, float4(tmp3.xyz, 6.0));
                     tmp2.w = tmp3.w - 1.0;
@@ -194,8 +237,8 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                     tmp2.w = pow(2.0, tmp2.w);
                     tmp2.w = tmp2.w * unity_SpecCube1_HDR.x;
                     tmp3.xyz = tmp3.xyz * tmp2.www;
-                    tmp5.xyz = tmp1.www * tmp5.xyz + -tmp3.xyz;
-                    tmp6.xyz = unity_SpecCube0_BoxMin.www * tmp5.xyz + tmp3.xyz;
+                    tmp6.xyz = tmp1.www * tmp6.xyz + -tmp3.xyz;
+                    tmp7.xyz = unity_SpecCube0_BoxMin.www * tmp6.xyz + tmp3.xyz;
                 }
                 tmp1.w = dot(inp.texcoord1.xyz, inp.texcoord1.xyz);
                 tmp1.w = rsqrt(tmp1.w);
@@ -227,7 +270,7 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 tmp0.z = 0.5 / tmp0.z;
                 tmp0.z = tmp0.z * 0.9999999;
                 tmp0.yz = tmp1.xx * tmp0.yz;
-                tmp1.xzw = tmp0.yyy * tmp4.xyz;
+                tmp1.xzw = tmp4.xyz * tmp0.yyy + tmp5.xyz;
                 tmp0.yzw = tmp4.xyz * tmp0.zzz;
                 tmp0.x = 1.0 - tmp0.x;
                 tmp2.w = tmp0.x * tmp0.x;
@@ -236,7 +279,7 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 tmp0.x = tmp0.x * 0.96 + 0.04;
                 tmp0.xyz = tmp0.xxx * tmp0.yzw;
                 tmp0.xyz = tmp2.xyz * tmp1.xzw + tmp0.xyz;
-                tmp1.xzw = tmp6.xyz * float3(0.5, 0.5, 0.5);
+                tmp1.xzw = tmp7.xyz * float3(0.5, 0.5, 0.5);
                 tmp0.w = tmp1.y * 0.00000002 + 0.04;
                 o.sv_target.xyz = tmp1.xzw * tmp0.www + tmp0.xyz;
                 o.sv_target.w = 1.0;
@@ -458,6 +501,7 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 float3 texcoord2 : TEXCOORD2;
                 float3 texcoord3 : TEXCOORD3;
                 float4 texcoord4 : TEXCOORD4;
+                float3 texcoord5 : TEXCOORD5;
             };
             
             v2f vert(appdata v)
@@ -481,10 +525,18 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 tmp1.z = dot(v.normal.xyz, unity_WorldToObject._m02_m12_m22);
                 tmp0.w = dot(tmp1.xyz, tmp1.xyz);
                 tmp0.w = rsqrt(tmp0.w);
-                o.texcoord1.xyz = tmp0.www * tmp1.xyz;
+                tmp1.xyz = tmp0.www * tmp1.xyz;
+                o.texcoord1.xyz = tmp1.xyz;
                 o.texcoord2.xyz = tmp0.xyz;
                 o.texcoord3.xyz = _WorldSpaceCameraPos - tmp0.xyz;
                 o.texcoord4 = float4(0.0, 0.0, 0.0, 0.0);
+                tmp0.x = tmp1.y * tmp1.y;
+                tmp0.x = tmp1.x * tmp1.x + -tmp0.x;
+                tmp1 = tmp1.yzzx * tmp1.xyzz;
+                tmp2.x = dot(unity_SHBr, tmp1);
+                tmp2.y = dot(unity_SHBg, tmp1);
+                tmp2.z = dot(unity_SHBb, tmp1);
+                o.texcoord5.xyz = unity_SHC.xyz * tmp0.xxx + tmp2.xyz;
                 return o;
             }
             
@@ -501,26 +553,66 @@ Shader "Custom/AvatarShader_10_All_Hair_Multishader_Opaque" {
                 fout o;
                 float4 tmp0;
                 float4 tmp1;
+                float4 tmp2;
+                float4 tmp3;
+                float4 tmp4;
                 tmp0.x = dot(inp.texcoord3.xyz, inp.texcoord3.xyz);
                 tmp0.x = rsqrt(tmp0.x);
                 tmp0.xyz = tmp0.xxx * inp.texcoord3.xyz;
+                tmp1 = tex2D(_Occlusion, inp.texcoord.xy);
+                tmp2.xyz = tmp1.xyz + _Ambient.xyz;
                 tmp0.x = saturate(dot(tmp0.xyz, inp.texcoord1.xyz));
                 tmp0.x = 1.0 - tmp0.x;
+                tmp0.yzw = _Color.xyz + _RimColor.xyz;
                 tmp0.x = log(tmp0.x);
                 tmp0.x = tmp0.x * 1.5;
                 tmp0.x = pow(2.0, tmp0.x);
-                tmp0.yzw = _Color.xyz + _RimColor.xyz;
                 tmp0.xyz = tmp0.xxx * tmp0.yzw;
-                tmp1 = tex2D(_Occlusion, inp.texcoord.xy);
-                tmp0.xyz = tmp0.xyz * tmp1.xyz;
-                tmp1.xyz = tmp1.xyz + _Ambient.xyz;
-                tmp0.xyz = _Color.xyz * tmp1.xyz + tmp0.xyz;
-                o.sv_target.xyz = tmp0.xyz * float3(0.96, 0.96, 0.96);
+                tmp0.xyz = tmp1.xyz * tmp0.xyz;
+                tmp0.xyz = _Color.xyz * tmp2.xyz + tmp0.xyz;
+                tmp0.w = unity_ProbeVolumeParams.x == 1.0;
+                if (tmp0.w) {
+                    tmp0.w = unity_ProbeVolumeParams.y == 1.0;
+                    tmp1.xyz = inp.texcoord2.yyy * unity_ProbeVolumeWorldToObject._m01_m11_m21;
+                    tmp1.xyz = unity_ProbeVolumeWorldToObject._m00_m10_m20 * inp.texcoord2.xxx + tmp1.xyz;
+                    tmp1.xyz = unity_ProbeVolumeWorldToObject._m02_m12_m22 * inp.texcoord2.zzz + tmp1.xyz;
+                    tmp1.xyz = tmp1.xyz + unity_ProbeVolumeWorldToObject._m03_m13_m23;
+                    tmp1.xyz = tmp0.www ? tmp1.xyz : inp.texcoord2.xyz;
+                    tmp1.xyz = tmp1.xyz - unity_ProbeVolumeMin;
+                    tmp1.yzw = tmp1.xyz * unity_ProbeVolumeSizeInv;
+                    tmp0.w = tmp1.y * 0.25;
+                    tmp1.y = unity_ProbeVolumeParams.z * 0.5;
+                    tmp2.x = -unity_ProbeVolumeParams.z * 0.5 + 0.25;
+                    tmp0.w = max(tmp0.w, tmp1.y);
+                    tmp1.x = min(tmp2.x, tmp0.w);
+                    tmp2 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp1.xzw);
+                    tmp3.xyz = tmp1.xzw + float3(0.25, 0.0, 0.0);
+                    tmp3 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp3.xyz);
+                    tmp1.xyz = tmp1.xzw + float3(0.5, 0.0, 0.0);
+                    tmp1 = UNITY_SAMPLE_TEX3D_SAMPLER(unity_ProbeVolumeSH, unity_ProbeVolumeSH, tmp1.xyz);
+                    tmp4.xyz = inp.texcoord1.xyz;
+                    tmp4.w = 1.0;
+                    tmp2.x = dot(tmp2, tmp4);
+                    tmp2.y = dot(tmp3, tmp4);
+                    tmp2.z = dot(tmp1, tmp4);
+                } else {
+                    tmp1.xyz = inp.texcoord1.xyz;
+                    tmp1.w = 1.0;
+                    tmp2.x = dot(unity_SHAr, tmp1);
+                    tmp2.y = dot(unity_SHAg, tmp1);
+                    tmp2.z = dot(unity_SHAb, tmp1);
+                }
+                tmp1.xyz = tmp2.xyz + inp.texcoord5.xyz;
+                tmp1.xyz = max(tmp1.xyz, float3(0.0, 0.0, 0.0));
+                tmp0.xyz = tmp0.xyz * float3(0.96, 0.96, 0.96);
+                tmp1.xyz = tmp1.xyz * tmp0.xyz;
+                o.sv_target3.xyz = pow(2.0, -tmp1.xyz);
+                o.sv_target.xyz = tmp0.xyz;
                 o.sv_target.w = 1.0;
                 o.sv_target1 = float4(0.04, 0.04, 0.04, 0.0);
                 o.sv_target2.xyz = inp.texcoord1.xyz * float3(0.5, 0.5, 0.5) + float3(0.5, 0.5, 0.5);
                 o.sv_target2.w = 1.0;
-                o.sv_target3 = float4(1.0, 1.0, 1.0, 1.0);
+                o.sv_target3.w = 1.0;
                 return o;
             }
             

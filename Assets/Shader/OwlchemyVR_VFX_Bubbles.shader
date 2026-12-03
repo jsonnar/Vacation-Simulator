@@ -71,6 +71,7 @@ Shader "OwlchemyVR/VFX/Bubbles" {
                 float4 tmp0;
                 float4 tmp1;
                 float4 tmp2;
+                float4 tmp3;
                 tmp0 = v.vertex.yyyy * unity_ObjectToWorld._m01_m11_m21_m31;
                 tmp0 = unity_ObjectToWorld._m00_m10_m20_m30 * v.vertex.xxxx + tmp0;
                 tmp0 = unity_ObjectToWorld._m02_m12_m22_m32 * v.vertex.zzzz + tmp0;
@@ -115,7 +116,8 @@ Shader "OwlchemyVR/VFX/Bubbles" {
                 tmp1.z = dot(v.normal.xyz, unity_WorldToObject._m02_m12_m22);
                 tmp0.y = dot(tmp1.xyz, tmp1.xyz);
                 tmp0.y = rsqrt(tmp0.y);
-                o.texcoord.xyz = tmp0.yyy * tmp1.xyz;
+                tmp1.xyz = tmp0.yyy * tmp1.xyz;
+                o.texcoord.xyz = tmp1.xyz;
                 tmp0.y = 1.0 / _FadeInRange;
                 tmp0.x = saturate(tmp0.y * tmp0.x);
                 tmp0.y = tmp0.x * -2.0 + 3.0;
@@ -123,7 +125,18 @@ Shader "OwlchemyVR/VFX/Bubbles" {
                 tmp0.x = tmp0.x * tmp0.y;
                 o.color = tmp0.xxxx * v.color;
                 o.texcoord2 = float4(0.0, 0.0, 0.0, 0.0);
-                o.texcoord3.xyz = float3(0.0, 0.0, 0.0);
+                tmp0.x = tmp1.y * tmp1.y;
+                tmp0.x = tmp1.x * tmp1.x + -tmp0.x;
+                tmp2 = tmp1.yzzx * tmp1.xyzz;
+                tmp3.x = dot(unity_SHBr, tmp2);
+                tmp3.y = dot(unity_SHBg, tmp2);
+                tmp3.z = dot(unity_SHBb, tmp2);
+                tmp0.xyz = unity_SHC.xyz * tmp0.xxx + tmp3.xyz;
+                tmp1.w = 1.0;
+                tmp2.x = dot(unity_SHAr, tmp1);
+                tmp2.y = dot(unity_SHAg, tmp1);
+                tmp2.z = dot(unity_SHAb, tmp1);
+                o.texcoord3.xyz = tmp0.xyz + tmp2.xyz;
                 return o;
             }
             

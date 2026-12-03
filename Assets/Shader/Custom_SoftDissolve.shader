@@ -83,6 +83,7 @@ Shader "Custom/SoftDissolve" {
                 float3 texcoord1 : TEXCOORD1;
                 float3 texcoord2 : TEXCOORD2;
                 float4 color : COLOR;
+                float3 texcoord3 : TEXCOORD3;
             };
             
             v2f vert(appdata v)
@@ -106,8 +107,16 @@ Shader "Custom/SoftDissolve" {
                 tmp0.z = dot(v.normal.xyz, unity_WorldToObject._m02_m12_m22);
                 tmp0.w = dot(tmp0.xyz, tmp0.xyz);
                 tmp0.w = rsqrt(tmp0.w);
-                o.texcoord1.xyz = tmp0.www * tmp0.xyz;
+                tmp0.xyz = tmp0.www * tmp0.xyz;
+                o.texcoord1.xyz = tmp0.xyz;
                 o.color = v.color;
+                tmp0.w = tmp0.y * tmp0.y;
+                tmp0.w = tmp0.x * tmp0.x + -tmp0.w;
+                tmp1 = tmp0.yzzx * tmp0.xyzz;
+                tmp0.x = dot(unity_SHBr, tmp1);
+                tmp0.y = dot(unity_SHBg, tmp1);
+                tmp0.z = dot(unity_SHBb, tmp1);
+                o.texcoord3.xyz = unity_SHC.xyz * tmp0.www + tmp0.xyz;
                 return o;
             }
             

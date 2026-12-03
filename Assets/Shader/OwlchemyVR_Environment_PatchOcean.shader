@@ -115,7 +115,7 @@ Shader "OwlchemyVR/Environment/PatchOcean" {
                 tmp1.y = unity_MatrixV._m23 * unity_ObjectToWorld._m33 + tmp1.y;
                 tmp1.x = tmp1.y * v.vertex.w + tmp1.x;
                 o.texcoord.w = -tmp1.x;
-                tmp1.xyz = tmp0.xwy * float3(0.5, 0.5, -0.5);
+                tmp1.xyz = tmp0.xwy * float3(0.5, 0.5, 0.5 * _ProjectionParams.x); // (was a fixed D3D flip; the XR eye textures need the runtime one)
                 o.texcoord1.xy = tmp1.yy + tmp1.xz;
                 o.texcoord1.zw = tmp0.zw;
                 tmp0.xy = tmp0.xy * float2(1.0, -1.0);

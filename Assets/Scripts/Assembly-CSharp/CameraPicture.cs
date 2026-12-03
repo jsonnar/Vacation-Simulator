@@ -679,7 +679,18 @@ public class CameraPicture : PropertyItem
         isDebug = _isDebug;
         saveableTexture.Texture = new Texture2D(1800, 1200, TextureFormat.ARGB32, false, true);
         saveableTexture.Texture.filterMode = FilterMode.Bilinear;
-        Graphics.CopyTexture(cameraRT, (Texture2D)saveableTexture);
+        if (cameraRT.antiAliasing > 1)
+        {
+            // (Unity 2020 will not CopyTexture out of a multisampled render texture: resolve it first)
+            RenderTexture resolved = RenderTexture.GetTemporary(cameraRT.width, cameraRT.height, 0, cameraRT.format, cameraRT.sRGB ? RenderTextureReadWrite.sRGB : RenderTextureReadWrite.Linear, 1);
+            Graphics.Blit(cameraRT, resolved);
+            Graphics.CopyTexture(resolved, (Texture2D)saveableTexture);
+            RenderTexture.ReleaseTemporary(resolved);
+        }
+        else
+        {
+            Graphics.CopyTexture(cameraRT, (Texture2D)saveableTexture);
+        }
         lastTaken = this;
         photoTakenTime = Time.time;
         pictureRenderer.material.mainTexture = (Texture2D)saveableTexture;
