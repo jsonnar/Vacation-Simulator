@@ -1,0 +1,3638 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b8b35243ddcfd0e085a6fa32f0a40a, type: 3}
+  m_Name: Scene_Summit
+  m_EditorClassIdentifier:
+  versionNumber: 1
+  startingNodeID: 7
+  nodes:
+  - id: 3
+    name: FlagRaised
+    comment:
+    position: {x: 433, y: 565}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesExceptThis
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: deaa9bc64724b6f44a689584afbd6eae, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_TeleportSystem
+      functionToCall: SetAllLinksForZoneEnabledState
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: zone
+          source: 0
+          objectType: OwlchemyVR.Teleportation.TeleportZoneData, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 15b105b47b879aa4a94b9cc45bcfef8e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: enabledState
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ManuallyStartInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 208c57e52f58ed249ab28a19b5105941, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ManuallyStartInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 208c57e52f58ed249ab28a19b5105941, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: d982d489860059e4a991022df8984fa8, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_Audio
+      functionToCall: PlaySoundFromAudioSource
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: sound
+          source: 0
+          objectType: UnityEngine.AudioClip, UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 8300000, guid: fdbeddd0624eb674fa6c59ad0c20c565, type: 3}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: uniqueAudioSource
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 96a836414d14669498f4243fe768495a, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: volume
+          source: 0
+          objectType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 1
+            intData: 0
+            floatData: 1
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: pitch
+          source: 0
+          objectType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 1
+            intData: 0
+            floatData: 1
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 10
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 42c13d9ce028e0844bc7fe45f67ecbe0, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0.5
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtPlayer
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 1.2
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 1
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 3e82f883b0ad7444387c80f48c13916e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 10.4
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: GOTO
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 12
+      outcomes: []
+  - id: 6
+    name: Skipping Cutscene
+    comment:
+    position: {x: 461, y: 21}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: SetActiveObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: objectToSet
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: state
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 18
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: SetActiveObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: objectToSet
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: state
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+  - id: 7
+    name: start
+    comment:
+    position: {x: 28, y: 26}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 2bc88740f12feae489a11a0edc766752, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_Goals
+      functionToCall: IfGoalComplete
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: goal
+          source: 0
+          objectType: GoalData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 0f7ecc631e7cce546a6bae879b37f84b, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes:
+      - outcomeID: true
+        nodeIDToTriggerOnOutcome: 6
+      - outcomeID: false
+        nodeIDToTriggerOnOutcome: 44
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 2bc88740f12feae489a11a0edc766752, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: GOTO
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+  - id: 12
+    name: Productivity Block
+    comment:
+    position: {x: 438, y: 882}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: RunTemplate
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: templateSettings
+          source: 1
+          objectType: OwlchemyVR.Brain.BrainTemplateExecutionSettings, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+      - label: templateSettings
+        id: 1
+        contents:
+        - label: template
+          source: 0
+          objectType: OwlchemyVR.Brain.BrainData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 5c018ffa92e6f0c469c72872d5caaaa5, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: VacationBotUnique
+          source: 0
+          objectType: UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: EfficiencyBotUnique
+          source: 0
+          objectType: UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: GraphPosition
+          source: 0
+          objectType: UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 13e53a7e84ff9fb499de1b60d8f84c40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 21
+      outcomes: []
+  - id: 18
+    name: summit finished
+    comment:
+    position: {x: 923, y: -47}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 2bc88740f12feae489a11a0edc766752, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_Goals
+      functionToCall: CompleteGoal
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: goal
+          source: 0
+          objectType: GoalData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 0f7ecc631e7cce546a6bae879b37f84b, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: d982d489860059e4a991022df8984fa8, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_Analytics
+      functionToCall: AnalyticsEventString
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: eventName
+          source: 0
+          objectType: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 2
+            intData: 0
+            floatData: 0
+            stringData: Funnel - Completed Peak
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: dataName
+          source: 0
+          objectType: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 2
+            intData: 0
+            floatData: 0
+            stringData: Funnel - Completed Peak
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: deaa9bc64724b6f44a689584afbd6eae, type: 2}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_TeleportSystem
+      functionToCall: SetAllLinksForZoneEnabledState
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: zone
+          source: 0
+          objectType: OwlchemyVR.Teleportation.TeleportZoneData, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 15b105b47b879aa4a94b9cc45bcfef8e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: enabledState
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 1
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+  - id: 21
+    name: Post Productivity Block
+    comment:
+    position: {x: 428, y: 967}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtDefault
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 1
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 42e8780bf2acbe148877bda8ce612ef6, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 1
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 6
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 0d3991ff7fc4dca4f89650b1c0ff2a7e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 1
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 2bc88740f12feae489a11a0edc766752, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: RunBrain
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: brainToStart
+          source: 0
+          objectType: OwlchemyVR.Brain.BrainData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 76599a00787de4e4d9899d5b31660e66, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 18
+      outcomes: []
+  - id: 23
+    name: Intro Dialogue
+    comment:
+    position: {x: 913, y: 98}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ManuallyStartInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ManuallyStartInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 1.5
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 37a48390e30014c41b4da79bb514dfdc, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 2.5
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 23cc4475db2549a4da57b093fa6ddee8, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 1
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 1.5
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 1.5
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: cecb2561f3662f94fb97d62320030ef6, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 1
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 3
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtPlayer
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 0.2
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtPlayer
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 2
+      delayTime: 6.8
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 35
+      outcomes: []
+  - id: 34
+    name: Flag raising sequence
+    comment:
+    position: {x: 436, y: 151}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ForceLookAtUpdate
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: instant
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 1
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtPlayer
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: GOTO
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 23
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: WaitForCauseGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: causeGroup
+          source: 0
+          objectType: OwlchemyVR.Brain.BrainCauseGroup, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 8
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes:
+              - worldEventData: {fileID: 11400000, guid: cdb9a1cf5ea83ea4dafe87f3df042f23, type: 2}
+                worldItemData1: {fileID: 11400000, guid: 441b390dd82bab8448a7029a58adf047, type: 2}
+                worldItemData2: {fileID: 11400000, guid: 9b62d9f9deabcbc4e93eb318bc872e86, type: 2}
+                amount: 0
+                isPositive: 1
+                allowRepeatedContribution: 1
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: trackingType
+          source: 0
+          objectType: OwlchemyVR.Brain.CauseGroupTrackingType, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 45
+      outcomes: []
+  - id: 35
+    name: While Flagpole Not Raised
+    comment:
+    position: {x: 1439, y: 235}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: WaitForInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: importance
+          source: 0
+          objectType: Bot+InteractionImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 36
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: WaitForInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: importance
+          source: 0
+          objectType: Bot+InteractionImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 39
+      outcomes: []
+  - id: 36
+    name: interacted with vbot
+    comment:
+    position: {x: 1418, y: 81}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesInGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: nodeGroupID
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: alsoCancelThisNode
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotActionDataFromList
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: botActionDataList
+          source: 1
+          objectType: BotActionDataParameterList, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      - label: botActionDataList
+        id: 1
+        contents:
+        - label: numberOfBotActionDatas
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 3
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData0
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 51618e4683852db4fa49538e22d63edc, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData1
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 18ea396480e84334cae918218229ecc7, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData2
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: aa3be1ffe5de39e4589665220b309147, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtDefault
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 35
+      outcomes: []
+  - id: 39
+    name: interacted with ebot
+    comment:
+    position: {x: 1417, y: 325}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesInGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: nodeGroupID
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: alsoCancelThisNode
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotActionDataFromList
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: botActionDataList
+          source: 1
+          objectType: BotActionDataParameterList, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      - label: botActionDataList
+        id: 1
+        contents:
+        - label: numberOfBotActionDatas
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 2
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData0
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 4a72c4a534a25b04c871576e79f7077e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData1
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 7773c0b8fb9b5f94fb6a63a321e7bc6e, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtDefault
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 35
+      outcomes: []
+  - id: 40
+    name: While Flag Not Raised copy
+    comment:
+    position: {x: 1392, y: 694}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: WaitForInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: importance
+          source: 0
+          objectType: Bot+InteractionImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 41
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: WaitForInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: importance
+          source: 0
+          objectType: Bot+InteractionImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 42
+      outcomes: []
+  - id: 41
+    name: interacted with vbot copy
+    comment:
+    position: {x: 1407, y: 544}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesInGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: nodeGroupID
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: alsoCancelThisNode
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotActionDataFromList
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: botActionDataList
+          source: 1
+          objectType: BotActionDataParameterList, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      - label: botActionDataList
+        id: 1
+        contents:
+        - label: numberOfBotActionDatas
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 3
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData0
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: c4e040fab527a944db27bc8a299019c5, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData1
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 4afc03d59abefa147bcac0a917ac216b, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData2
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 9f851a34b9b6c04429133f4ea3cede44, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtDefault
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 40
+      outcomes: []
+  - id: 42
+    name: interacted with ebot copy
+    comment:
+    position: {x: 1414, y: 787}
+    group: 0
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesInGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: nodeGroupID
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: alsoCancelThisNode
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtObject
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: lookTarget
+          source: 0
+          objectType: OwlchemyVR.UniqueObjectData, OwlchemyVR, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotActionDataFromList
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: botActionDataList
+          source: 1
+          objectType: BotActionDataParameterList, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      - label: botActionDataList
+        id: 1
+        contents:
+        - label: numberOfBotActionDatas
+          source: 0
+          objectType: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 2
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData0
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: ea58075f382bd4d46b354deace00a78c, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: botActionData1
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: cc86275a77a850d40bceab94bb1335e4, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 92e7e6688d5b55341a408e30d7177f40, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: LookAtDefault
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 40
+      outcomes: []
+  - id: 43
+    name: Open Chest ShortCut copy
+    comment:
+    position: {x: 1, y: 235}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: WaitForKeyPressed
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: key
+          source: 0
+          objectType: UnityEngine.KeyCode, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 281
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: requireShift
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: requireCtrl
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: requireAlt
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 3
+      outcomes: []
+  - id: 44
+    name: GameModeCheck copy
+    comment:
+    position: {x: 6, y: 129}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: d982d489860059e4a991022df8984fa8, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Progression
+      functionToCall: IfGameMode
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes:
+      - outcomeID: developerMode
+        nodeIDToTriggerOnOutcome: 43
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 11400000, guid: d982d489860059e4a991022df8984fa8, type: 2}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: GOTO
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 34
+      outcomes: []
+  - id: 45
+    name: React to crank finished
+    comment:
+    position: {x: 442, y: 364}
+    group: -1
+    interruptType: 0
+    executeType: 0
+    effects:
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: CancelAllNodesExceptThis
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: ManuallyStartInteraction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: PlayBotAction
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: data
+          source: 0
+          objectType: BotActionData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 4
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 11400000, guid: 5a42a577d0639074d961ac18756a8c7f, type: 2}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: importance
+          source: 0
+          objectType: BotVoiceController+VOImportance, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: type
+          source: 0
+          objectType: BotVoiceController+VOType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    - timingMode: 1
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 11400000, guid: 49ee0cc5c3e65c541821a67a26e86a67, type: 2}
+      contextObjectTemplateID: -1
+      className: Bot
+      functionToCall: FinishedInteracting
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents: []
+      nodeIDToTriggerOnComplete: 40
+      outcomes: []
+    - timingMode: 0
+      delayTime: 0
+      contextIsSelf: 1
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: OwlchemyVR.Brain.BrainControlledModule_Core
+      functionToCall: WaitForCauseGroup
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: causeGroup
+          source: 0
+          objectType: OwlchemyVR.Brain.BrainCauseGroup, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 8
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes:
+              - worldEventData: {fileID: 11400000, guid: 693d8d4ff7c479943bef4c7a667f5807, type: 2}
+                worldItemData1: {fileID: 11400000, guid: 441b390dd82bab8448a7029a58adf047, type: 2}
+                worldItemData2: {fileID: 11400000, guid: 9b62d9f9deabcbc4e93eb318bc872e86, type: 2}
+                amount: 0
+                isPositive: 1
+                allowRepeatedContribution: 1
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: trackingType
+          source: 0
+          objectType: OwlchemyVR.Brain.CauseGroupTrackingType, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 6
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: 3
+      outcomes: []
+  nodeGroups:
+  - id: 0
+    name: InteractionLoop
+    color: {r: 0.59353745, g: 0.9528302, b: 0.5438323, a: 1}
+  localVariables: []
+  templateRequirements: []
+  templateOutcomes: []

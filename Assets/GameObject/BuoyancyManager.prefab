@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: BuoyancyManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 013cd7d319f52bdc9a43b005d60e7a61, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  impactDownEffectPrefab: {fileID: 114099118695303065, guid: 6e858790d44313343a7d41a2f58acdc8, type: 2}
+  impactUpEffectPrefab: {fileID: 114099118695303065, guid: e231282a1bc880f40ae2dfba59b48f9d, type: 2}
+  impactEffectVelocityCutoff: 3.5
+  splashEffectPrefab: {fileID: 114884547391421755, guid: e9511da018c9c3f4cb098d8922257bac, type: 2}
+  splashVelocityCutoff: 0.8
+  splashSounds:
+  - {fileID: 8300000, guid: 7df847b28700f544b908d8674a69665c, type: 3}
+  - {fileID: 8300000, guid: 56ac339ef17574f449934a7c3d75b3ee, type: 3}
+  - {fileID: 8300000, guid: af06df2fedcc4a54c9214c915b677769, type: 3}
+  - {fileID: 8300000, guid: 62180ea2fc0598245983377b7b94ee7d, type: 3}
+  splashSoundCooldownTime: 0.25
+  ignoreSplashSoundsAtDistance: 10
+  splashMinPitch: 0.6
+  splashMaxPitch: 1.2
+  splashAmpModifier: 0.1
+  splashAudioPreset: {fileID: 114724804207875695, guid: 3d0703047c0e9784ab022c342cf8f6e7, type: 2}
+  rippleEffectPrefab: {fileID: 114724804207875695, guid: 267934c2b119bb24e99b542d3b6e7b05, type: 2}
+  rippleVelocityCutoff: 0.01
+  minDistPerRipple: 0.1
+  rippleSounds:
+  - {fileID: 8300000, guid: 18b3774e2699efd409b2b96211dfb5a5, type: 3}
+  - {fileID: 8300000, guid: 3c1e3305b9c76e84290756e3c432ea91, type: 3}
+  - {fileID: 8300000, guid: dcb1155416462334b865528a9b46002e, type: 3}
+  - {fileID: 8300000, guid: d90dfb72149e86f4b878b50919d5ccac, type: 3}
+  - {fileID: 8300000, guid: 32006358f6f73ae4a8d3ae41b578a9cf, type: 3}
+  ignoreRippleSoundsAtDistance: 9
+  rippleEffectsPerSound: 12
+  onlyDoRippleSoundForHeldItems: 1
+  underwaterBubbleEffectPrefab: {fileID: 114724804207875695, guid: 2c2231cf64160914b8651c21a5bdf764, type: 2}
+  underwaterBubbleVelocityCutoff: 0.01
+  minDistPerUnderwaterBubble: 0.11

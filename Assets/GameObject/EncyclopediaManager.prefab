@@ -1,0 +1,1556 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  m_Layer: 0
+  m_Name: EncyclopediaManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.2477821, y: 0.00049871206, z: 0.7593802}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d42e5cbf17f5d04ee96865f409778127, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  worldItem: {fileID: 114703437598541787}
+  includeBots: 0
+  specialEntries:
+  - {fileID: 11400000, guid: 7621f64accc0af8449e2209ff3136323, type: 2}
+  ignoredEntryDatas: {fileID: 11400000, guid: 2a431749f6a25114ba92cd305fb37441, type: 2}
+  itemEntries:
+  - worldItemData: {fileID: 11400000, guid: badd6b5ed947a7244a71ca2e7f4d4d00, type: 2}
+    prefabName: Acorn
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5fbe4db6a24dbbb418c329eacd554085, type: 2}
+    prefabName: Acorn_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: aafa572b26e96a44d92524e8d471f30f, type: 2}
+    prefabName: Airhorn
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c47b69caa97705f47942da9c0fb2cf6a, type: 2}
+    prefabName: AlarmClock
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 031ded454c93c1f4aae56caaadd2b710, type: 2}
+    prefabName: AntifreezeBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bd9bf7785915318468a328965894b07a, type: 2}
+    prefabName: AntlersHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5d050db05ec04994987eda00d56c7b52, type: 2}
+    prefabName: Apple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 42f9acb76c9193640b84e58e107fc6fb, type: 2}
+    prefabName: AppleSlice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b8fc734a1ba98fe4a852e949ef18200e, type: 2}
+    prefabName: ForestArgyleGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 428c9e2d13d5a0548bacdf27b97ae618, type: 2}
+    prefabName: ArtistGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: db7d9d33be4680f41a84f7e49bb4e87a, type: 2}
+    prefabName: ForestAviatorGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 307537c8d6bfd4d4b9d1b7c00835ccaa, type: 2}
+    prefabName: AviatorSunGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f710c27f0dcb9414188b3ea64e623502, type: 2}
+    prefabName: Avocado
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e28cc36a08003d746911333b1f68eda4, type: 2}
+    prefabName: Avocado_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f13dc30edb217d546b73a88df998329f, type: 2}
+    prefabName: Bacon
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 812035d7b5ee9394cb5e155cf0b10e10, type: 2}
+    prefabName: Mushroom_Poison
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f765b668d9fb84e439d6fe27654be597, type: 2}
+    prefabName: Mushroom_Slice_Poison
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e24d5a2327bc2f84d927fdfd478ceebd, type: 2}
+    prefabName: Balloon
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 450a435aacff85448a5d0c01bda8c0f3, type: 2}
+    prefabName: BalloonHandle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bfd427031534cf740a3ffef0e26019b9, type: 2}
+    prefabName: Banana
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a0a32e1c7c9bcc94ab8d80af4e63ade5, type: 2}
+    prefabName: BananaSlice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ae5b2069cffc8d942869d3421a595288, type: 2}
+    prefabName: BaristaGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a3d0d2c7abe38324fb8d9eed30632ba6, type: 2}
+    prefabName: BaristaBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9d17bc4ae15d3b748ae0b326d249554c, type: 2}
+    prefabName: BaristaBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4b290e1918dd0524aac1619683e768b3, type: 2}
+    prefabName: BasketBall
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2aaee22eb80f41749a6724eeff8452c1, type: 2}
+    prefabName: BathBomb_Pink
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5b7a0fc243f2baa4898255d1a3af04e2, type: 2}
+    prefabName: BathBomb_Green
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5486f5aafc11eac49bbc67ab322bfe11, type: 2}
+    prefabName: BathBomb_Purple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ac44b63b9952af64584bed8c52f788ee, type: 2}
+    prefabName: BathBomb_Yellow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 948151650bda7e5479484595dbaf1bbd, type: 2}
+    prefabName: BathBomb_Blue
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9c8e4a400b821b746808f123057567f4, type: 2}
+    prefabName: BatterBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f4fd2340d1da32548a905b9e1a2853ef, type: 2}
+    prefabName: BeachBall
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 70cf258551947834aaeefc9643743441, type: 2}
+    prefabName: Glasses_BeachBall
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4c21d0e4c0bc98d40aafcd114b954603, type: 2}
+    prefabName: WoodenGlasses_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5fe32c9c438a0d943a781b930a2a051b, type: 2}
+    prefabName: BeachCup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a1eb1bfead92d7048b12e7c08fad57dd, type: 2}
+    prefabName: SnowGlobe_Beach
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ca37a7b5c7595a447b7ff896113166e3, type: 2}
+    prefabName: BeachBallPillow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7121dbc380ba0aa43a7243dff4a37389, type: 2}
+    prefabName: BeachBum_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7501e4de15bc2f24ea42d92a1aa82c96, type: 2}
+    prefabName: BeachBum_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c7266b240b0948b48917ba4cfc1937ff, type: 2}
+    prefabName: BearClaw
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ae06917e339a8c541ba8f45e065df1fd, type: 2}
+    prefabName: BearHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9fca27516a6a494429ebf894d6300fb6, type: 2}
+    prefabName: Berry
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b3f1a802edbfb654f92a0c8e1f9f2ecf, type: 2}
+    prefabName: Berry_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f25aae44685ae3d4caa075ecdc322f42, type: 2}
+    prefabName: BirdWhistle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f6a9dc9886c3a3c4089e8e7215daf0c7, type: 2}
+    prefabName: BirdBotGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1a171b5394e455346af47a9edab982ca, type: 2}
+    prefabName: BirdBotHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ee00b6416ab06924db5025cfb72029a1, type: 2}
+    prefabName: SparklingDrink_Blue
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6daeb10ad8b65b146a784410b89854d4, type: 2}
+    prefabName: Book_AbominableSnowBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a80763e06124ae24eb20ca8c145884ae, type: 2}
+    prefabName: Book_BeachBumBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 87ccd2a32e26aef4a9fe8636049b055a, type: 2}
+    prefabName: Book_BotMoss
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9e9c43ea935455942a588dbf2659ea6e, type: 2}
+    prefabName: Book_Biome_Beach
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a31893461b964eb46a3c53a8160ee876, type: 2}
+    prefabName: Book_HowToCamera
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ae08ff4980a44a24b9c6acb92e614d43, type: 2}
+    prefabName: Book_Cryptids
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b251c84800113214b970ce52b4e3f13c, type: 2}
+    prefabName: Book_Biome_Forest
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e3deba6e193d0e1499ec2538ef2c389f, type: 2}
+    prefabName: Book_Biome_Mountain
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f40187d22291b8e48bb55792464c1037, type: 2}
+    prefabName: Book_HowToSafe
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4dd349d392b2ef145b201e3c95c50fa3, type: 2}
+    prefabName: Book_HumansGuideToSelf
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 031c72d3f4d294241a0df9f20bd8c1eb, type: 2}
+    prefabName: Book_SirPies
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8053eb68d66dde640bae173e9f2cf4b8, type: 2}
+    prefabName: Book_Freeze
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0d33c295ed7181b44a3d153340fd7e2d, type: 2}
+    prefabName: Book_NaturePoems
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3e738736f57038643abad594b158d714, type: 2}
+    prefabName: Book_Facts
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 069fa05bf035a6d4ca5744ffd522122e, type: 2}
+    prefabName: Book_BeachRomance
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0ecc2ed09c68faf428e0ed0652f31513, type: 2}
+    prefabName: Book_BathroomThoughts
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 028fca8b8f7399c498c6412860d7a7d3, type: 2}
+    prefabName: Book_BeachMagazine
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f8757df93670d1948a81ca4eb28fc37d, type: 2}
+    prefabName: Book_SnowyRomance
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 195568859c7beeb42bcf154c4d23ecd1, type: 2}
+    prefabName: Book_SpookyRomance
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 801423127f9cbf6499fc495e36bd38fb, type: 2}
+    prefabName: Book_TVGuide
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f4d38da71c786a044987f33eb54324ef, type: 2}
+    prefabName: Botanist_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f4d03b6ed80528a49b7afe6689027857, type: 2}
+    prefabName: Botanist_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f3678c5c4fef9c748899887f98693ca2, type: 2}
+    prefabName: Botanist_SoilCan
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0adf0d86b6c92e148963b0915846549c, type: 2}
+    prefabName: Bread
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7e2d50c9a00acc94c822b269030f3d93, type: 2}
+    prefabName: BreakfastSausage
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 849015c15f59001499f7678468c08e27, type: 2}
+    prefabName: Broccoli
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f5c8c4254219e1c43976404277978a90, type: 2}
+    prefabName: Broccoli_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 08c47370bcd0547478a823560283a9ab, type: 2}
+    prefabName: BugBotBowHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5719a0331b960554386417f88a24eeaa, type: 2}
+    prefabName: BugBotGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f639ed4c8bf00544a947b5f6a81cafcc, type: 2}
+    prefabName: BurgerBun_Bottom_Regular
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 32fe3ba3984e85c4bb8c3ac38d4fe7dd, type: 2}
+    prefabName: BurgerBun_Top_Regular
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 881852c419addde41a09504ee51e80be, type: 2}
+    prefabName: BurgerBun_Slice_Regular
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3df2d9ed680c1fa4085a69ba0b02d28b, type: 2}
+    prefabName: BurgerPatty
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f4a8522961f04b44cafd3001344ce5fe, type: 2}
+    prefabName: ButterBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5e1fdb21c72f44544bb68c43e048fe91, type: 2}
+    prefabName: Butterfly
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 463f49cc6eb1e4a448437b3336460d8d, type: 2}
+    prefabName: ParentBotHat_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8c49194ed517df2469f92fd1fd312579, type: 2}
+    prefabName: CannedFoodLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0720235bf805e8f44871d968b92d4f4e, type: 2}
+    prefabName: Canteen
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8c7e39101e63dcc49b3d0d2cf64875ef, type: 2}
+    prefabName: Canteen_Cap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ef696d4e49f37384cb103e07ebe6b02f, type: 2}
+    prefabName: CaptainHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 476cdad2f9f021247af41205509a6173, type: 2}
+    prefabName: DrinkSyrupBottle_Caramel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2073f9e54f29c264f85354840b031396, type: 2}
+    prefabName: Carrot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: acea00df2f281bb4cab6d8dee3bb4f92, type: 2}
+    prefabName: Carrot_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 26fbe2fd9ecc5264ab2827c412190527, type: 2}
+    prefabName: GameCartridge_0x1000
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c8922b9d67045ab42822dcbde1f47308, type: 2}
+    prefabName: GameCartridge_BotSkater
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 98adf5f4784544f4a9ea15c23f3292bc, type: 2}
+    prefabName: GameCartridge_CastleBlaster
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c91ae6073cd5a75468525e6f25fc8f5d, type: 2}
+    prefabName: GameCartridge_ChooseWisely
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 876fca35358cc58499d132feab8d7f8b, type: 2}
+    prefabName: GameCartridge_FishMaster
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 16faccc86b8111746a629de8f487b1e4, type: 2}
+    prefabName: GameCartridge_A
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1b406150258228f4cb5cec1e16e69aaf, type: 2}
+    prefabName: GameCartridge_B
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bc1f11e4492a9b848ace277dbe45ce94, type: 2}
+    prefabName: Catfish
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 43cb16d941f67584c966b560d4bccb02, type: 2}
+    prefabName: Cherry
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bdaa160892213514b89639805fa10a94, type: 2}
+    prefabName: Cherry_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 84aed0dd2ae596d41ab323ca0e7535de, type: 2}
+    prefabName: ChildBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 94d2e84e6a066594497679cb9238da44, type: 2}
+    prefabName: Chip_Normal
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 69ca06ca8c2a3b243b2717c309310206, type: 2}
+    prefabName: ChipBag_MicrochipBrand
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b347ba45170d6c44fa258ff77ad3b1a9, type: 2}
+    prefabName: ChipBag_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d4f8affea7da0724d8148ea50c3bbd14, type: 2}
+    prefabName: ChipBag_Tab
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3df643ddaa00a5b448d9c3c354f87831, type: 2}
+    prefabName: ChocolateSquare
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d5a5834c3333a8f4f988e6e34affefe2, type: 2}
+    prefabName: ChocolateSquareBar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7b7e9cc7479dada44a1543b3d015ead8, type: 2}
+    prefabName: IceCreamSlice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 92cbe177d4ab36247b2d3b32b42d5959, type: 2}
+    prefabName: MiniDonut_Chocolate
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7642d8fe9d5d51340aac63898d719cc8, type: 2}
+    prefabName: MiniDonut_Chocolate_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 037b7eba059ba164c900eeaff2ea61be, type: 2}
+    prefabName: ChocolateSyrupBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2ffa115f2ccf0ed4695193170346994a, type: 2}
+    prefabName: ChocoStrawberry
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 530b71f3b69f1cc4593c21b5650514e3, type: 2}
+    prefabName: CandyBar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e6816679b628c6448b6411eb0b064104, type: 2}
+    prefabName: CandyBar_ChunkyChoco_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4145426d8a56f9244b5589ae290eb244, type: 2}
+    prefabName: Shell_Clam
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f17c2122153638f4da5f6d462287f147, type: 2}
+    prefabName: Shell_Clam_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a98e27df2ecfaa24cb6e7b00b3818e19, type: 2}
+    prefabName: ClimberBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5388e8dc6527af54186aad0341ec1c82, type: 2}
+    prefabName: Coconut
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 113d1361f5ef2f24282645fec7a0541b, type: 2}
+    prefabName: CoconutMug
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4563f997e7f600144978ec77af10b860, type: 2}
+    prefabName: Coconut_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4822ca2df97b87c449ad01ba25838f8c, type: 2}
+    prefabName: CoffeeCreamer
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 563ce8d56f38a7d4daff077d7d45336e, type: 2}
+    prefabName: CoffeeCup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5d35c73e899bd5c4983eb21a2dead583, type: 2}
+    prefabName: ColdBrewBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9cad57a5ea9165347ba6f7d05e9fbdcb, type: 2}
+    prefabName: ColdBrewCap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 633ac9f696ada674bb55d5c11fd6b1eb, type: 2}
+    prefabName: Goggles_Cold
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 108f22baf5f15a34f99431dbbcb394f0, type: 2}
+    prefabName: Comb
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 476f9a3cfbc41e046ae1cbc0ee7a6c4a, type: 2}
+    prefabName: Compass
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6a520bd75cec0b649bdc797cd30af323, type: 2}
+    prefabName: Shell_Conch
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f2b566ecfa9057846a17c9e6233a923e, type: 2}
+    prefabName: Shell_Conch_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bdc159b6425e807419f8f20579972c30, type: 2}
+    prefabName: Bottle_Coolant
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e9b90d7047edf8c4e88767a551a91835, type: 2}
+    prefabName: Bottle_Coolant_Cap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7d8b1276a8bfb8742996a05ee2891c76, type: 2}
+    prefabName: CornCob
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a442a853e96497e4e85f16163abab21a, type: 2}
+    prefabName: CornCob_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b6ce8ca27e49f6f4a8525490a3a236cc, type: 2}
+    prefabName: Flower_Cosmos
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a28a2a5784e968f4abd88700c9acdab0, type: 2}
+    prefabName: Shell_Cowrie
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c0c01cf4f4b51c644a98945d3088be32, type: 2}
+    prefabName: Shell_Cowrie_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5127384168b71644389593924ea27c3c, type: 2}
+    prefabName: HermitCrab_Body
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a3a1acf6891480946a87e3d59a8f7f93, type: 2}
+    prefabName: HermitCrab_Shell
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3c16fef889abb2341aa684b08b28cea9, type: 2}
+    prefabName: CupHolder
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a5030164c4c9cfa45b96ab3fdafdd54f, type: 2}
+    prefabName: Dice_20Sided
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 89a5ff631e3b3a849bbcf56dcfe72a95, type: 2}
+    prefabName: Dice_6Sided
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 71025546bb9868f4c821ccda46ca175d, type: 2}
+    prefabName: Flower_Daisy
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 54bb6a1e5787f2444b060ae5d81d9abf, type: 2}
+    prefabName: DeerHoof
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e5716f3c0aa802047a89476f6e5bdede, type: 2}
+    prefabName: DehydratedFood
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2e0dc269347b9e14ca2f8c3b8f529dbd, type: 2}
+    prefabName: DehydratedNonFood
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 78a53ad6d4b20fa469ed81d046d8cdb3, type: 2}
+    prefabName: DeliveryCartLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ac6c78a68cafd42469e25b591eef57c1, type: 2}
+    prefabName: SodaCan_DietDrOil
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7700fd17f5bdcc44c94352f433c24973, type: 2}
+    prefabName: Goggles
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a69c4b8d700f1724780031b12dd9c537, type: 2}
+    prefabName: Dragonfly
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a8576973ec9534549b15640058355ef0, type: 2}
+    prefabName: SandCastleDeco_DriftWood
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9f5f227dc3ac3714c8bdd01f6ccf0c08, type: 2}
+    prefabName: CoffeeCube_03
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6f5f5ac73688f0549bc4ac740bdfa171, type: 2}
+    prefabName: CoffeeCube_04
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 30159191d52787848a8125df10cb8d04, type: 2}
+    prefabName: CoffeeCube_06
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 02cb8101733b424498b73b0007c26b96, type: 2}
+    prefabName: CoffeeCube_05
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 02cc201ef90b3e04bac3b908d5577ba3, type: 2}
+    prefabName: CoffeeCube_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 499b100de07508445ad876553a43bb8d, type: 2}
+    prefabName: CoffeeCube_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 49c5f0291cf9e2e44b2ee2407efa21ff, type: 2}
+    prefabName: DuckSponge
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 77c8ae3e140e63648ae1e733ff6ca4c8, type: 2}
+    prefabName: Dumbbell
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 80741c92ea616b143a27d87ac61a59df, type: 2}
+    prefabName: ToyBot_Efficiency
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6f5f2e783c1b78c4a861aaaf826396ae, type: 2}
+    prefabName: Popsicle_EfficiencyBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bdaac36212216124e9a4bf49a2631161, type: 2}
+    prefabName: CEBotGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c0829c2f6079d4c429a120dccb6d7ebb, type: 2}
+    prefabName: CameraButtonDisplayTablet
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9984b38686726ce42a3807d55f395f8c, type: 2}
+    prefabName: Egg
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4b698f1efd4a6204694af67fba844541, type: 2}
+    prefabName: EggInsides
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: daa4535908945da45a3aeced9d950cb3, type: 2}
+    prefabName: MountainMug_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: dbc0509e8ecf2f249858f575af3b295c, type: 2}
+    prefabName: Eyepatch
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3559dcf337efa5146bd4b1136ef9b3a5, type: 2}
+    prefabName: Shell_Fan
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 22548a544667282438e3ca3547193d36, type: 2}
+    prefabName: Shell_Fan_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 43d0ea4e7ed3b6d4392f00188935d05d, type: 2}
+    prefabName: Camera_Fancy_Lens
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4a493a2589c967a45855aa9c89f741e3, type: 2}
+    prefabName: Camera_Fisheye_Lens
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: efe74022441162e4a979e5bb09381fb7, type: 2}
+    prefabName: SandCastleDeco_Flag_Square
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9a5edff7b2707774f8ed1a267cea2596, type: 2}
+    prefabName: Flower
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7badf5c9415086a4b887349df8c455ba, type: 2}
+    prefabName: FlyingDisc
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 06aeba2fe79d883419086185f238afcd, type: 2}
+    prefabName: ForestHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: fa49786c8a85ad4409bf267f6681435a, type: 2}
+    prefabName: ForestRoundGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4d246eb3d9a0b3544ac8e62657d24b6e, type: 2}
+    prefabName: SnowGlobe_Forest
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 40d82069b3e650b4b977896ba973051c, type: 2}
+    prefabName: GardenFlamingo
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f9b08d6d0c8db4d4c92112c72b0c7698, type: 2}
+    prefabName: GardenGnome
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 15d5634ce98919943a69ed2d3ee41401, type: 2}
+    prefabName: GiftBox
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1b78a2fb3c6f2d64b897bf8f03094452, type: 2}
+    prefabName: GlassCup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ce079b6c052a99343a003bd99390fad6, type: 2}
+    prefabName: Glasses_SingleMaterial
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3beebe814042ce64180fb24e35e9157b, type: 2}
+    prefabName: Goldfish
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 77cc60dcf9221f14595fc361c373b77e, type: 2}
+    prefabName: GoneFishinHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 37ef3636fd078be488cd8342add19736, type: 2}
+    prefabName: GoupCan
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e0efc7d3dbc40764789f5ffdab601a49, type: 2}
+    prefabName: GoupCan_Tab
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e4b301b1d901f4e429a63599cf3a23df, type: 2}
+    prefabName: GrahamCracker
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 077dfe488f427834ea8f109ee7b5e655, type: 2}
+    prefabName: GrowBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ee58099e1fcefe9409aaa6f3d7260beb, type: 2}
+    prefabName: Guppy
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d93dd4212913c43488056ff3d20b8c4d, type: 2}
+    prefabName: HairGel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 327679ec6a5b6eb4caf8ae36175c49cf, type: 2}
+    prefabName: HairGelLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 304a356f1f567cb4c9cf494334d70770, type: 2}
+    prefabName: Harmonica
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 27e499c89b83de54a8925accf4b4389e, type: 2}
+    prefabName: HeatedGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4436683b54a18bb4f98786fde20515dc, type: 2}
+    prefabName: DrinkSyrupBottle_Honey
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e4ab2af4d7967834194f9f46491ff6e1, type: 2}
+    prefabName: HoneyPot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: cf2666a8e33b27d4d83d41c5b2f93bec, type: 2}
+    prefabName: Hook
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 432928ac7990c884781f92de46135ef4, type: 2}
+    prefabName: Hotdog3Pack
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4e4886d4e012ad1449de2eed664f0130, type: 2}
+    prefabName: Sausage3Pack
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d7cff86ca0d0fb84786fab0a230ae77a, type: 2}
+    prefabName: HotDogBun
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a90cf08388e23804dbc50bc0143ba9a1, type: 2}
+    prefabName: HotDogWiener
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 61282e2599f780b4b89362478e2883e7, type: 2}
+    prefabName: HotSauce
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d0bdec2afe15d5e4cb7b0780bcd3d6c2, type: 2}
+    prefabName: HotSauce_Cap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d68548e63c3c51e428af69124c64cbe6, type: 2}
+    prefabName: HotTubGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c5e34ffef3f4da0428ec8416b3183242, type: 2}
+    prefabName: HotTubHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9bdf2fd9822f8eb41beac949f5ff38fd, type: 2}
+    prefabName: HotdogPatty
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b0ffda657c64ead4da71aa8b79f7d59f, type: 2}
+    prefabName: IHeartVacayPillow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5894c64e8a925a84b8cad5bec6003c5c, type: 2}
+    prefabName: IceCreamCone
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 626e433e06f76e2469dc40a11ce89b55, type: 2}
+    prefabName: IceSculptingColorBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ea139f5a23c616245bc20b3b4a7ad9ad, type: 2}
+    prefabName: IceBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 057845a444b150741875e9e97910fdc2, type: 2}
+    prefabName: IceBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7ea772378314efa4d9414f19b4904ab0, type: 2}
+    prefabName: IcePick
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 81d33d208fa003f488a61da4bcdea0e5, type: 2}
+    prefabName: Hat_Island
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b308f29ad2c84964490fa0cab60a6929, type: 2}
+    prefabName: JamBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5040bab40d7b6944db2edd5eb22cee57, type: 2}
+    prefabName: JoyStick
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 293d6471add8cd041b41f476e668257d, type: 2}
+    prefabName: Kazoo
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ad801b973bf8a0b4d9b22e190c9b5f42, type: 2}
+    prefabName: KetchupBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c64e0fc2577a7cb4bb4e5e10c13b4a49, type: 2}
+    prefabName: ChestKey01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2651f09b94bbdcd419ebb269213af02e, type: 2}
+    prefabName: ChestKey03
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 225b4c5bd616539478c75a9eddd08962, type: 2}
+    prefabName: ChestKey02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b3841bfccf0558c4baaccc97b2412b20, type: 2}
+    prefabName: KnittingBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e637d46067808f8458c5a17d615af7af, type: 2}
+    prefabName: KnittingBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ecec257a41cf1d0439d6a44ae6948a14, type: 2}
+    prefabName: LabeledCup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5c04f863ea5521b43a879442a1defa94, type: 2}
+    prefabName: SodaCan_PartyLaqua
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 29be3f5d782ef3146b2a11bbbdff7376, type: 2}
+    prefabName: SodaCan_ForestLaqua
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 658e2d63efc90ad4abefdee604a6c60c, type: 2}
+    prefabName: SodaCan_MountainLaqua
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1e722f282110aec47a079a30b8fcf4f0, type: 2}
+    prefabName: SodaCan_BeachLaqua
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 72dd837d9bb373746825801f58f11c6d, type: 2}
+    prefabName: ForestLeafGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2a94eb0f2c2f4f040b04abff68800930, type: 2}
+    prefabName: Lemon
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 13266fb0c4f123c44be12da09dd285e8, type: 2}
+    prefabName: Lemon_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: cfd078479e4eef54fb5936af97c776c9, type: 2}
+    prefabName: Lettuce
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 74bce5423d3ea3748a8014da8ab91d43, type: 2}
+    prefabName: Lettuce_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: cfb8c6d8075e1d54896ac0d79eae291b, type: 2}
+    prefabName: InnerTube_PinkDonut
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 11a63309f7378464aa2934cde6eaa8dd, type: 2}
+    prefabName: InnerTube_Rainbow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e037472411fc3904d9232b025087647b, type: 2}
+    prefabName: FlotationDevices_Stripes
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9db2298dfae837e43a5205ae0a32670c, type: 2}
+    prefabName: InnerTube_BrownDonut
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8f56bdbf89369f64ab377ccf7217f7bc, type: 2}
+    prefabName: SandCastleDeco_LifePreserver
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ab90bc42062bfd84ca290387d9eb2aee, type: 2}
+    prefabName: LifeGuardGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7d26678e0902b694b9343843ba509be1, type: 2}
+    prefabName: Flower_Lily
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c1e14597bb5f72e4db851aacfa3d6cc2, type: 2}
+    prefabName: Lime
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 44caaf80cd1104e459d3b91e58f95b0d, type: 2}
+    prefabName: Lime_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 49f8931d0522d184c8e6740a184e3c8b, type: 2}
+    prefabName: Macaron
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2362fd82ef1bf74488e86587e82168e9, type: 2}
+    prefabName: Marshmallow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 677ca76f7313e804eb4714d1334bc59b, type: 2}
+    prefabName: Match
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: aedd4502c44e6c1498fd9947f9496ec3, type: 2}
+    prefabName: MayoBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 49514330e370ad74e8ed70b775d0003e, type: 2}
+    prefabName: Meatball
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e59922ffe43c8b24ebf15e9890c25dc0, type: 2}
+    prefabName: Chip_MicrochipBrand
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c653b88415eff7d4eb9029ef2eedebf9, type: 2}
+    prefabName: Carton_Cream
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1acf43663698b9046951242070153e69, type: 2}
+    prefabName: Carton_Cream_Cap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: edd87c0e9419cef448f1073695d959e4, type: 2}
+    prefabName: MiniDonut
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7b88e31d38757ba42922071e622d5ff8, type: 2}
+    prefabName: MiniDonut_Pink_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4703a8102688ab54faab731e0f1a3e5f, type: 2}
+    prefabName: MiniJuice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8741b2b52193f3e48bf1a2bb460eeeb6, type: 2}
+    prefabName: MiniJuice_Cork
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f07a064c7ee0196418badbbe213de858, type: 2}
+    prefabName: MiniUmbrella
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b6ca6ec695a41b244b898d1336fff63d, type: 2}
+    prefabName: DrinkSyrupBottle_Mint
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3a11d1a5cd55c8841a4a51697bc5db53, type: 2}
+    prefabName: Mitten_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 48ccbf15c49fe074cab26370ea17da89, type: 2}
+    prefabName: MooseHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 603ec5b8a11feb44385269d033606f07, type: 2}
+    prefabName: CoffeeMug_Vacay_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 426572167ed796c41926646b71565a3c, type: 2}
+    prefabName: Moth
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8725e4cefde3a5e4ebcb9c6851968f16, type: 2}
+    prefabName: MountainBeanieHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c92b4fe1419b6fc49ad6825252ede0b8, type: 2}
+    prefabName: MountainMug_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2960e83d59178364aa36d75099ee2537, type: 2}
+    prefabName: SnowGlobe_Mountain
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 28fb036aed8aaf94f881c73d4ceef5c0, type: 2}
+    prefabName: MountainShopBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ebb477d72bc8c63448ef5400dd51e707, type: 2}
+    prefabName: MountainShopBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5626b51caeff7874caf04a7b8751340f, type: 2}
+    prefabName: Mushroom
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 41d7c4646fbb0a14c991496ac61b5872, type: 2}
+    prefabName: Mushroom_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5734785d2a5a11643af6906ff845424b, type: 2}
+    prefabName: MustardBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c133dd53f840e2c408b82e78951b2cac, type: 2}
+    prefabName: MysteryPatty
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 35d99337e0e92af4690ed25314950b28, type: 2}
+    prefabName: NotTunaCan
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 825a67c9b790ae04f8a2d4d1b44e973f, type: 2}
+    prefabName: CookingOil
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3f9bde4c6a422f14da11175f3ab42017, type: 2}
+    prefabName: Camera_OldTimey_Lens
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: dd7621420832ed7429374cb3a95c37e0, type: 2}
+    prefabName: OrangeJuiceBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 82edaeadf54df804bba5a5029e8df8bf, type: 2}
+    prefabName: OrangeJuiceCap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8f6cb3d1d4d0d9a49846cfd1350dad2b, type: 2}
+    prefabName: OversizedSunglasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1caabf93628170e4182a8937469ff7b7, type: 2}
+    prefabName: CameraPicture_Painting
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8559fd743d051e54c873f6e818bbb9f7, type: 2}
+    prefabName: SandCastleDeco_PalmTree
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 62871d2b5e97af54095b8747954da82f, type: 2}
+    prefabName: Glasses_PalmTree
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d159f1128d0ae6f438f20a8b5adbc119, type: 2}
+    prefabName: Pancake
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 184e4118f45515d42a74857307fb66d0, type: 2}
+    prefabName: ForestPancakeGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 55c77b3a8b522d94d9f91bc72428df51, type: 2}
+    prefabName: ParentBot_Glasses_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3d6c8166b7182c64a91db9616659b220, type: 2}
+    prefabName: ParentBot_Glasses_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 70ee2baf0685535419eb29d5b9f6b382, type: 2}
+    prefabName: ParentBotMug
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7a5ce66f03c79d64b86973b060cc08a3, type: 2}
+    prefabName: PartyCake
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4fe76853b141f9a4eb20c4c6fb879b83, type: 2}
+    prefabName: PartyCake_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 50a07011425377b48aa37a575cd2293c, type: 2}
+    prefabName: PartyCheeseCube
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2b8dbf09a3acb704e8cf07c529355d55, type: 2}
+    prefabName: PartyCup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 226b91fd2185d6940a0d0225ca508f96, type: 2}
+    prefabName: PartyHat_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 54336e31def85c044978517dce7946ae, type: 2}
+    prefabName: PartyHat_04
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 422dc09c95ef9654cab1d13b3570c2c3, type: 2}
+    prefabName: PartyHat_06
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 73beed5e97230d9499d018f907a00f16, type: 2}
+    prefabName: PartyHat_03
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7f71362a3e3a477439e6d2f9e3a29d0c, type: 2}
+    prefabName: PartyHat_05
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f37491a950c8662428a54b358872889f, type: 2}
+    prefabName: PartyHat_07
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: eb7ce37a67bbefc4f948f1b1ca0f1297, type: 2}
+    prefabName: PartyHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6e76c9e8831ab974cbda8f9046eca71f, type: 2}
+    prefabName: PartyPopper
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ea0efde30a2e9cf4ba344bad4482f90c, type: 2}
+    prefabName: PBCelery
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 93f9d14833a37a1498c59710c570cefe, type: 2}
+    prefabName: Peach
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 21f0144afe58511408eae043d1fdcda7, type: 2}
+    prefabName: Peach_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 025a5181a96ae004597f55572a683be5, type: 2}
+    prefabName: PeakBar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4576de442f6877544b1bb7f10e36b599, type: 2}
+    prefabName: PeakBar_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: af79c0e93e90f0748a545c6a8bc9da42, type: 2}
+    prefabName: Pearl
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 825e576d1037d464db128ee41049339d, type: 2}
+    prefabName: Flower_Periwinkle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c9bbe1f11062b63498862e0ed1a243fe, type: 2}
+    prefabName: PhoneHandset
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9bf108faf0bbd934599a6c4a0cd0bd59, type: 2}
+    prefabName: PostcardBotGlasses_Teal
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 643b0b5a7f3c4364599bf6e55e554d54, type: 2}
+    prefabName: PostcardBot1Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 781ec28b2ac79014bbcec46afeb9732e, type: 2}
+    prefabName: PostcardBotGlasses_Green
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bb5d605db7134364f826cd49de6371e0, type: 2}
+    prefabName: PostcardBot2Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b38d1371aefb7984bbe8147f37f12c2e, type: 2}
+    prefabName: PostcardBotGlasses_Blue
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 062dbfee13991b04faef6972d11382e8, type: 2}
+    prefabName: PostcardBot3Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: af5660f3ee993354eb06506ed9f63969, type: 2}
+    prefabName: Pickle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 33c5580f3f0f2734da702d651ea81093, type: 2}
+    prefabName: Pickle_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4b778a0f9902181449e477803ad9867f, type: 2}
+    prefabName: CameraPicture
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d99c59d3b3f0fcc42b6e250b06d8ac6c, type: 2}
+    prefabName: PictureFrame_ColorPalette
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 14938fcadce9f8e479a8ca19ae815aa8, type: 2}
+    prefabName: PieSlice_Regular
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3c926f46d2fa99a46b76f58efa81c2b5, type: 2}
+    prefabName: PigBlanket
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 952cae86f5486f54f9b4faaf2cb36a7d, type: 2}
+    prefabName: Bed_Pillow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3688e98985881ae40b0aa250d6daca9f, type: 2}
+    prefabName: Pillow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d1a287fcddd6ae04ca82eb863920e740, type: 2}
+    prefabName: PillowChocolate
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5afaba0adb7f21e46b4b3b996a6fb12d, type: 2}
+    prefabName: Pineapple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: db4fef365aa0a554ea6eef5146c1dc10, type: 2}
+    prefabName: Glasses_Pineapple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 13b3bd3580956c64b8ecea195810a5ff, type: 2}
+    prefabName: Hat_Pineapple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 94f0c6f1250f4c24d81b9454de3bb606, type: 2}
+    prefabName: Pineapple_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: de39b692645491b498e0cf43089c05d1, type: 2}
+    prefabName: PirateHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 29fd635f1bbec874d9dccaa941bac23f, type: 2}
+    prefabName: PieSlice_Pizza
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a04f3bfc28f8b14478780225be08ea7c, type: 2}
+    prefabName: Berry_Poison
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e29b372aca835634c8ca8e097c0c2bdb, type: 2}
+    prefabName: Berry_Poison_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c2a48f87cee222948b6f5303f267aa5f, type: 2}
+    prefabName: Noodle_Mac
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 478b8bde8eedb4746a451a67ca2db172, type: 2}
+    prefabName: Noodle_Pen
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f3b2ae885249867409713a19664af996, type: 2}
+    prefabName: Flower_Poppy
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7168928896dfffe409ddd94ed1c91b76, type: 2}
+    prefabName: Popsicle_Regular
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 694e621147d90a54ba3b2927ecec20cd, type: 2}
+    prefabName: Popsicle_EfficiencyBot_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 06cc090d944898a499f41742a8a84bc1, type: 2}
+    prefabName: SandCastleDeco_Porthole
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 55b648aa821bb68488e51f31d4db9b09, type: 2}
+    prefabName: Postcard
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6cfd18f40ab862246a89821627b0ef0b, type: 2}
+    prefabName: Pretzel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2bc3e7a39535e3847a7ded06aefb93cd, type: 2}
+    prefabName: BurgerBun_Bottom_Pretzel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: dee25a329f83a744891f4883fed68bbe, type: 2}
+    prefabName: PretzelBun
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 83de678269544274091107d4b28c55d0, type: 2}
+    prefabName: BurgerBun_Slice_Pretzel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 260d3f2403387334890dec9bbf36c263, type: 2}
+    prefabName: BurgerBun_Top_Pretzel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bd03a060b411e8c479c75f00b7680fdc, type: 2}
+    prefabName: PufferFish
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2956b3e7fdf774a498cdaa0a5ba991b2, type: 2}
+    prefabName: PumpSoapBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: df3fe3fec6edfdd438c98b42eaa1a9dd, type: 2}
+    prefabName: Pumpkin
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a5b3f2113d75cfc40ba19f6de7e2437c, type: 2}
+    prefabName: Pumpkin_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8400fd734c7296a4ba4221da7d001c84, type: 2}
+    prefabName: PurpleMountainGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9ebd90799fec4c54ca41f0c71991594d, type: 2}
+    prefabName: SparklingDrink_Purple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2990b15663516204cb8bf2a8ee593e8e, type: 2}
+    prefabName: PuzzlePiece_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 44af5b729e7cbd84aa79f46f9028be7c, type: 2}
+    prefabName: PuzzleBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d84082235a9d18f46bde218bed6aad65, type: 2}
+    prefabName: PuzzleBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c03af468fbc68354199683e91af6af67, type: 2}
+    prefabName: PieSlice_Quiche
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f71b0e1718acc444e94f56a5eeb470f8, type: 2}
+    prefabName: PortableRadio
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9616a8080862b7845b2860d261696d02, type: 2}
+    prefabName: RaftBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 144b75454f83d3746af1021218a36eac, type: 2}
+    prefabName: RaftBot_Helmet
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 48975d18f3e7fab44a255fdd1111afd0, type: 2}
+    prefabName: Trout
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8d442d1ab0ff1e74495b629259760995, type: 2}
+    prefabName: RangerBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 648b234a08e55884eaefa0310472a7f5, type: 2}
+    prefabName: Razor
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e5cb8794c64ee214a960bdcafe59a0ec, type: 2}
+    prefabName: Onion_Red
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0e2972091a3f77f49808a20b2a9d95a0, type: 2}
+    prefabName: Onion_Red_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5d6c01224a66e9d4594a840c35df5c61, type: 2}
+    prefabName: RepellentSpray
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 83563e8474c0af84c956ad6f8cb48bf4, type: 2}
+    prefabName: RiverBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 967aa9fe23a4f1e4990dd8723c22d3d5, type: 2}
+    prefabName: RiverBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6c856e4b24780b843a2e9a904d0b153f, type: 2}
+    prefabName: RoastingStick
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b9b06f0b1e8f431428b3366bb0897023, type: 2}
+    prefabName: Goggles_MintRound
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 10d2cebba930baa4e97349de71431bd7, type: 2}
+    prefabName: Goggles_RainbowRound
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b57a7a3113b857a43912e7e68055ad6d, type: 2}
+    prefabName: RoundTopperGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f80ce3d86b7b3da4f9be4e21efed4e16, type: 2}
+    prefabName: RubberOwlbert_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3b27e3d62513b7f4488b1f16b922fc1d, type: 2}
+    prefabName: RubberOwlbert_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5d58699c56c9d524b81974a32dba0055, type: 2}
+    prefabName: Salmon
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 175fea40b7c430c4aac236f48ab14e28, type: 2}
+    prefabName: SandCube_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 600a164633805b64c95be26651c2fea1, type: 2}
+    prefabName: SandCube_Doorway
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: faae415fe51d8de4a937d3fe4a032710, type: 2}
+    prefabName: SandCube_4WayArch
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d431485bb97ce774d8caaf7d23083c17, type: 2}
+    prefabName: SandCube_6WayWindow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ff9727a2953c0eb49a4fef83d1bf661a, type: 2}
+    prefabName: SandCube_Basic
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 04d70f93bdbcbc84cb95eb90c460e11a, type: 2}
+    prefabName: SandCube_Tower
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 962f9fc77788e9b4397a2b7a977bc13e, type: 2}
+    prefabName: SandCube_Window
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8c4f4a7a48573e74192fcb43ef48eb7e, type: 2}
+    prefabName: SandDollar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b45b5553983717648b3c71abe411fa07, type: 2}
+    prefabName: SandHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 11c04fb7b9e0d3b4db4f76c6a5271df8, type: 2}
+    prefabName: SandBotGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a3b7ef56b03faba4f9108480e3077739, type: 2}
+    prefabName: SausagePatty
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 65b09c1d0e4b43b4b9ad61c5b665189f, type: 2}
+    prefabName: SausageWiener
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5adf21b06927d4d43b1467d05bcaad71, type: 2}
+    prefabName: ShampooBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2d2a61844ae60f7459317febf48d726a, type: 2}
+    prefabName: ShampooLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3f4611c62ac8a08479ea18e0c328345b, type: 2}
+    prefabName: Shrub
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8baad4c03f483884180be3b69ac49b44, type: 2}
+    prefabName: SkiPole
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7c37a2df491ca104286fa551783405eb, type: 2}
+    prefabName: SkiBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 185ff9f047c183a449182dbe50ac759e, type: 2}
+    prefabName: SkiBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2d19b75bd1dbfc0479f9fb0919f7275f, type: 2}
+    prefabName: SkippingRock
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d4759b26f2591724bbaf1fd8e42ed9a7, type: 2}
+    prefabName: SleepMask
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7926b1f486b876642b28a29cdc26a4ce, type: 2}
+    prefabName: Goggles_Slim
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9f447090a068676428a64a79e600aa14, type: 2}
+    prefabName: SlingShot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d8f8868b01574bf46ab6979820c26305, type: 2}
+    prefabName: Snowball
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1031a6b80c029d344bdcfab365dd79dc, type: 2}
+    prefabName: SnowboardHelmet_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: fdf7d6361c38a8843999703ab1f63255, type: 2}
+    prefabName: SnowboardHelmet_Blue
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8a3200f1577b4764ca93d9e84e7573f2, type: 2}
+    prefabName: SnowboardHelmet_Pink
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ac01d88cbfe083b4194aba8060b3b11c, type: 2}
+    prefabName: SnowboardHelmet_Purple
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0cbfb87c573e79945bfb95437a85efc2, type: 2}
+    prefabName: Snowflake
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 0c3b736ce9d5de64eb67563902f6aadc, type: 2}
+    prefabName: SnowSafetyBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ca993395bbc93444dadc62fef56d7391, type: 2}
+    prefabName: SnowyGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ad0ee4b3547aa20489a613ec90c129f8, type: 2}
+    prefabName: SoapBar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8efe36ef2b0f1644dba962d73b4fa992, type: 2}
+    prefabName: HandBall
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d36513f298318964e9bf15167e63cc93, type: 2}
+    prefabName: SodaCan_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b0c8ccf4c37854e48b2fb7c3b9110178, type: 2}
+    prefabName: SodaCan_Tab
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e271501be930c9748af4e02f173c00ee, type: 2}
+    prefabName: Carton_SoyMilk
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c9a42df6d25db36459120d7a015c1971, type: 2}
+    prefabName: SparkBar
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 287a0deaec9ecfb4bb97f74c0f624f15, type: 2}
+    prefabName: SparkBar_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7d2b873fbcabcda4fafb5367d0a74c8b, type: 2}
+    prefabName: SparklingCap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9193476032b5aec4ead19dd4e7b73264, type: 2}
+    prefabName: SodaCan_Spintz
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 85bafa949899ab34b84921a50aaf83fa, type: 2}
+    prefabName: Shell_Spiral
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 15b09d44498de8845aaf5eefc2b5253d, type: 2}
+    prefabName: Shell_Spiral_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6a44a622ab1dba94982ae8e249fe73c8, type: 2}
+    prefabName: Glasses_SportsBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 474e6f1a740227a44bc1c0714d52649c, type: 2}
+    prefabName: SportsHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 46c047126a701f544876e4e7dd55fd9c, type: 2}
+    prefabName: StarGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bae41511f2a51f4409db0f8f47d4724b, type: 2}
+    prefabName: Stick
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b14b43ecf283b384ebf3e1e75d0ec612, type: 2}
+    prefabName: BugStrawHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 4fe192805fabdf34cbb91e9d259e58ad, type: 2}
+    prefabName: StrawberrySyrupBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7c2d8089ff7d55540984319e9c27a3d0, type: 2}
+    prefabName: StripesPillow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: babc1d24a9bb85841b367c85c78142fa, type: 2}
+    prefabName: Flower_Sunflower
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: bfcb32b87b9e5b349bd0e44fe9cf37c0, type: 2}
+    prefabName: SunscreenBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 96781f30200b3c7489b1f318ef8fa631, type: 2}
+    prefabName: SunscreenLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b77029f3fd86ce04da740c0cf63c0a90, type: 2}
+    prefabName: SweetPotato
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b65fefc3ce72ee24cbc243ab41a261fa, type: 2}
+    prefabName: SweetPotato_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 822a503564aed284089155130859e2e6, type: 2}
+    prefabName: Cheese_Swiss
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 62d480649c6dc1e498c49078ff3fa573, type: 2}
+    prefabName: Cheese_Swiss_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 1cda6c44f77e623418331c6e73bc61e1, type: 2}
+    prefabName: Syrup
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 24b80a0ac7eb62f4e9982c5679ff5dca, type: 2}
+    prefabName: TeenageBot_Glasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c02d2fba671f9a4429dbe6464fa7c321, type: 2}
+    prefabName: TeenageBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 264b31d458052bf4894e7b3cb0a58967, type: 2}
+    prefabName: Toothbrush
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b4e449fa4b81bdc488b19d41782e4a96, type: 2}
+    prefabName: ToothpasteLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5ec421b8f98f292499768d59dae025cd, type: 2}
+    prefabName: Toothpaste
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2e6c2bf8a9ab1d840a68e0c32e8b21d0, type: 2}
+    prefabName: Camera_Telephoto_Lens
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 2bf1aae280ea5f54e83ff511154498f2, type: 2}
+    prefabName: Telescope
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6a85eb34b33145e4fa2f057d2591356b, type: 2}
+    prefabName: DrinkSyrupBottle_ThermalPaste
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 77c654c07c5e5ef45b2c25acba4b0ab0, type: 2}
+    prefabName: ToastyBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8a143962b4f205f4fbd086f8c4d9b364, type: 2}
+    prefabName: Tomato
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3861b2956f9568c4887d1de03aa024a8, type: 2}
+    prefabName: Tomato_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 53c33f941723a3c46891fb64d29eb199, type: 2}
+    prefabName: TootCushion
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: fdb08a2eae0bf82488c67e1fa124c242, type: 2}
+    prefabName: TopHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 45f4894dc5590fc4ebf9bfafae94d969, type: 2}
+    prefabName: TortillaChip
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 158fb1d9015d3284988e5cd9a7af8b8c, type: 2}
+    prefabName: CannedFood_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 01913c5cd6650e746aaeb822c09ef817, type: 2}
+    prefabName: TreeHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 260842cc2c029e240bbef9d993f12c21, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Base
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b649ec0303ba1414e96f45ceb8336beb, type: 2}
+    prefabName: SeaLifeDioramaTrophy_CoconutCrab
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6b96096f8d9b17a4b9867019fc74824b, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Dolphin
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e5bf4631548bb014f8cc3aac5b3d3443, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Eel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: aa4db6e447777ec4ca21d2d0745aee0b, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Octopus
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: f9a635179e912d645a8e833a43c43de2, type: 2}
+    prefabName: SeaLifeDioramaTrophy_SeaTurtle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ce79d615948c37849b80041256aba920, type: 2}
+    prefabName: SeaLifeDioramaTrophy_SeaHorse
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3402cdda2e86aa548a0f892d28c4c373, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Stingray
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 39572b669b9a955489f712f9e1d16494, type: 2}
+    prefabName: SeaLifeDioramaTrophy_Whale
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6a805fb83ffe1fb4f8ea9a11cf783452, type: 2}
+    prefabName: Truffle_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e7ca4dacdaa2d244f8fadd1b0dd16117, type: 2}
+    prefabName: Truffle_02
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 117f1d19625af9a48b9f7529a7c741eb, type: 2}
+    prefabName: TunaSlice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 471584144cf237f4aa73b97d23c1a1ca, type: 2}
+    prefabName: Ukulele
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 06b390ae625129b4f814b29e6d57b111, type: 2}
+    prefabName: SandCastleDeco_Umbrella
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 8c9ab62b82cd4e9488370f3db4920a4a, type: 2}
+    prefabName: Hat_Umbrella
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e33f92ba647703542beb24c707350d63, type: 2}
+    prefabName: Shell_Unicorn
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7734b8c32001c8f44913d0114408abe2, type: 2}
+    prefabName: Shell_Unicorn_Deco
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 171bc3f3bbf812443a353d06a030352d, type: 2}
+    prefabName: CoffeeMug_Vacay
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: e5f882fb33f2e13418b93c2df9b53f0a, type: 2}
+    prefabName: Popsicle_VacationBot
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5e8c18853ea79784097fe2f2d573ea16, type: 2}
+    prefabName: ToyBot_Vacation
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 444afdc50360f4344ae6b8639effefc1, type: 2}
+    prefabName: IceCreamScoop
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d1aec8bf5d04efe4a9bcdb092e5db74a, type: 2}
+    prefabName: VeggiePatty
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 887831c2baa186f41ba01655d8fd2597, type: 2}
+    prefabName: Flower_Violet
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 24656afabf95b6a4cb7bc4fa7a6202f7, type: 2}
+    prefabName: Volleyball
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: c0b5e972c1048ff4e80276fa9dfbcafb, type: 2}
+    prefabName: WaffleVoxel
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 7b7dd50789918b946992e639cf3b2bbc, type: 2}
+    prefabName: Goggles_Warm
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ae6042e56ffcb134fa3c39e9bd4e75f2, type: 2}
+    prefabName: WaterBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: b4222df4a6cace1488c8b0f3fee96593, type: 2}
+    prefabName: WaterBottleLid
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 6e95863a15bdf8546b6f243d94467f4c, type: 2}
+    prefabName: WateringCan
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9afa0c538b15ad1428288da621f5e409, type: 2}
+    prefabName: WatermelonSlice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3d40f77dc12cc544ba7bde37c44a0bd7, type: 2}
+    prefabName: Bottle_WeedKiller
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 33c8e550a64275d49b563cedab2da42b, type: 2}
+    prefabName: Bottle_WeedKiller_Cap
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5613ad80051fba546883761f18f92e60, type: 2}
+    prefabName: ForestWhiteGlasses
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 598b93fcb4d7e1b4ca033b725609284e, type: 2}
+    prefabName: Onion_White
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5414d977be5042741bd09551d86f1248, type: 2}
+    prefabName: Onion_White_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 600b1098a1493d8408187d7f2ea36f6f, type: 2}
+    prefabName: FurryBot_Hat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 647149846bcdcd748ad1f810fdd392ce, type: 2}
+    prefabName: FurryBot_Mask
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: afbd32e9bd14af841b5b9cf2870fdb79, type: 2}
+    prefabName: WoodChip
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: d007ce3ba78907c43bf62ac9a5930c7a, type: 2}
+    prefabName: WoodenTopHat
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 9381037e10ba1df4c808062c64791857, type: 2}
+    prefabName: FlyingDisc_Wooden
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: a0cd8e84020df8b49852801662d42c8a, type: 2}
+    prefabName: WoodenMug
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: fba94e5435a712849ac116fad4f7f74a, type: 2}
+    prefabName: WoodenGlasses_01
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 5d26c37809ee93c48acfc0bfeee98c73, type: 2}
+    prefabName: Cheese_Yellow
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 055b32c813cb9994db2a289e8e3ee593, type: 2}
+    prefabName: Cheese_Yellow_Slice
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 71a68e87d5b75b943ae1dfed00db01ff, type: 2}
+    prefabName: YogaBottle
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: fb09d24c1381c074c8edf13fd4a9c137, type: 2}
+    prefabName: YogaBotDumbbell
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: 3e90d1a8f8fff124d853787c9ee4eb92, type: 2}
+    prefabName: CandyBar_Yummo
+    entryType: 1
+  - worldItemData: {fileID: 11400000, guid: ac13d51bdc677084b9d0d0992be00f3e, type: 2}
+    prefabName: CandyBar_Yummo_Slice
+    entryType: 1
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d9ca8ce8f56d486aa63061be5b2b13e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf911a78445b99fb4dc929ea67192dfe, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  worldItemData: {fileID: 11400000, guid: b3f3e654999b7c84e8f7300314349bec, type: 2}
+  grabbableItem: {fileID: 0}
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 196e11a1fa2a95b5f07966da6d8edd36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  uniqueObjectData: {fileID: 11400000, guid: cfc9bf6fdab401842b8fd2fd75010404, type: 2}
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0de4fa50ff2694322e9592ecc612c059, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  type: 1

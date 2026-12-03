@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b5efbc5cc6f12cca02581976aa4331, type: 3}
+  m_Name: Postcard_Forest2_WoodStuff
+  m_EditorClassIdentifier:
+  flavorText: What wood you do?
+  hintSprite: {fileID: 21300000, guid: 74ce3bc545c693e4597faf2b851ab72b, type: 2}
+  successVO: {fileID: 11400000, guid: 09d3c3b777572984db325613b5eb9de2, type: 2}
+  validTeleportZones: []
+  optionalTotalNumRequiredItems: 0
+  requiredSubjects:
+  - validWorldItemDatas:
+    - {fileID: 11400000, guid: a0cd8e84020df8b49852801662d42c8a, type: 2}
+    hasStateCondition: 0
+    stateCondition:
+      timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className: BrainControlledModule_Postcards
+      functionToCall: IfPropertyStateConditionOnSelf
+      argumentProviderSets:
+      - label: Arguments
+        id: 0
+        contents:
+        - label: conditionList
+          source: 1
+          objectType: OwlchemyVR.PropertyStateConditionList, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 1
+      - label: conditionList
+        id: 1
+        contents:
+        - label: numberOfConditions
+          source: 0
+          objectType: System.Int32, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 0
+            intData: 1
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: condition0
+          source: 1
+          objectType: OwlchemyVR.PropertyStateCondition, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          value:
+            type: 0
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: 2
+      - label: condition0
+        id: 2
+        contents:
+        - label: propertyItemClassName
+          source: 0
+          objectType: System.String, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 2
+            intData: 0
+            floatData: 0
+            stringData: OwlchemyVR.GrabbableItem, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: propertyStateKey
+          source: 0
+          objectType: System.String, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 2
+            intData: 0
+            floatData: 0
+            stringData: IsBeingHeld
+            boolData: 0
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+        - label: desiredState
+          source: 0
+          objectType: System.Boolean, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          value:
+            type: 3
+            intData: 0
+            floatData: 0
+            stringData:
+            boolData: 1
+            vector3Data: {x: 0, y: 0, z: 0}
+            objectData: {fileID: 0}
+            colorData: {r: 0, g: 0, b: 0, a: 0}
+            causeGroupData:
+              logicType: 0
+              numberRequiredToComplete: 1
+              resetOnComplete: 0
+              causes: []
+            animationCurveData:
+              serializedVersion: 2
+              m_Curve: []
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          additionalDataIndex: -1
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    numberOfUniqueInstances: 1
+  - validWorldItemDatas:
+    - {fileID: 11400000, guid: afbd32e9bd14af841b5b9cf2870fdb79, type: 2}
+    hasStateCondition: 0
+    stateCondition:
+      timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className:
+      functionToCall:
+      argumentProviderSets: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    numberOfUniqueInstances: 1
+  - validWorldItemDatas:
+    - {fileID: 11400000, guid: d007ce3ba78907c43bf62ac9a5930c7a, type: 2}
+    hasStateCondition: 0
+    stateCondition:
+      timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className:
+      functionToCall:
+      argumentProviderSets: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    numberOfUniqueInstances: 1
+  - validWorldItemDatas:
+    - {fileID: 11400000, guid: 4c21d0e4c0bc98d40aafcd114b954603, type: 2}
+    - {fileID: 11400000, guid: fba94e5435a712849ac116fad4f7f74a, type: 2}
+    hasStateCondition: 0
+    stateCondition:
+      timingMode: 0
+      delayTime: 0
+      contextIsSelf: 0
+      contextObject: {fileID: 0}
+      contextObjectTemplateID: -1
+      className:
+      functionToCall:
+      argumentProviderSets: []
+      nodeIDToTriggerOnComplete: -1
+      outcomes: []
+    numberOfUniqueInstances: 1
+  subgoal: {fileID: 11400000, guid: 2b92c422283bd4e4faaf384d95f80802, type: 2}

@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  m_Layer: 0
+  m_Name: ItemRetrievalManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694cccbcd173de2635b5b25d3cafe8ee, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  worldItem: {fileID: 114703437598541787}
+  visualizeState: 0
+  playspacePrefabsPerLayout:
+  - layout: {fileID: 11400000, guid: 4caa64458ebe88545b7d69bce8f5c653, type: 2}
+    playspacePrefab: {fileID: 114313026266067498, guid: c353c1d0477cf7043b8a5b66a36b9db7, type: 2}
+  - layout: {fileID: 11400000, guid: 11ee8d8cb574f91448e693d16e7f61fb, type: 2}
+    playspacePrefab: {fileID: 114002669891404536, guid: a2bffa8ce4278454daf9927af5529e73, type: 2}
+  - layout: {fileID: 11400000, guid: 5b3a3515e0360ef429919c28c863b7f8, type: 2}
+    playspacePrefab: {fileID: 114025901758691103, guid: 2165e2e93448cd746bb43a9ec43d7495, type: 2}
+  fxPoofOut: {fileID: 114703437598541787, guid: 1930cfc01229104439e5ea1b14b2ae8a, type: 2}
+  fxPoofIn: {fileID: 114703437598541787, guid: 1930cfc01229104439e5ea1b14b2ae8a, type: 2}
+  destroyAllLostItemsWhenChangingSceneGroup: 1
+  destroyAllFloorItemsWhenChangingSceneGroup: 1
+  destroyAllHomedItemsOnFloorWhenChangingSceneGroup: 1
+  firePlayspaceEventsForHeldItems: 1
+  velocityThresholdTimeoutWhenLost: 2
+  velocityThresholdTimeoutWhenDropped: 4.11
+  minVelocityBeforeRetrieving: 1.05
+  minTimeBeforeRetrieving: 1.4
+  requireGazeBeforeRetrieval: 0
+  gazeConeAngle: 18
+  maxNumberOfItemsOnZoneFloor: 10
+  recentlyDiscardedItemBufferSize: 2
+  continuouslySuppliedLimitPerArea: 5
+  floorCleanupDestroyEffect: {fileID: 114618682377417806, guid: f87283849054c4146bc7b2a976128ce3, type: 2}
+  floorCleanupScaleOutCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.9999999
+      inSlope: -0.6555122
+      outSlope: -0.6555122
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.51169443
+    - serializedVersion: 3
+      time: 0.050696447
+      value: 1.0516089
+      inSlope: -0.011425328
+      outSlope: -0.011425328
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.65055007
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.26061037
+      value: 0.6625061
+      inSlope: -1.3526196
+      outSlope: -1.3526196
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.13230777
+      outWeight: 0.20373456
+    - serializedVersion: 3
+      time: 0.35179317
+      value: 0.107438125
+      inSlope: -6.3693156
+      outSlope: -6.3693156
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.09027841
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d9ca8ce8f56d486aa63061be5b2b13e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf911a78445b99fb4dc929ea67192dfe, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  worldItemData: {fileID: 11400000, guid: 57c80cf4a00f42846aa6172f3b266d31, type: 2}
+  grabbableItem: {fileID: 0}
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 196e11a1fa2a95b5f07966da6d8edd36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  uniqueObjectData: {fileID: 11400000, guid: 2bc4ace24ec57f148ba9736d860233e6, type: 2}
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49d189fb50a3978f4dc86f47699b8a38, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  definitions:
+  - worldItemDatasToCombine:
+    - {fileID: 11400000, guid: badd6b5ed947a7244a71ca2e7f4d4d00, type: 2}
+    allowCleanupWhenHasChildren: 0
+    allowCleanupWhenHasParent: 0
+    overrideDefaultMaxCount: 1
+    maxCountOverrideValue: 10
+  - worldItemDatasToCombine:
+    - {fileID: 11400000, guid: d8f8868b01574bf46ab6979820c26305, type: 2}
+    allowCleanupWhenHasChildren: 0
+    allowCleanupWhenHasParent: 0
+    overrideDefaultMaxCount: 1
+    maxCountOverrideValue: 10
+  - worldItemDatasToCombine:
+    - {fileID: 11400000, guid: ff9727a2953c0eb49a4fef83d1bf661a, type: 2}
+    allowCleanupWhenHasChildren: 0
+    allowCleanupWhenHasParent: 0
+    overrideDefaultMaxCount: 0
+    maxCountOverrideValue: 5

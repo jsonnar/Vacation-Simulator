@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: MultiSceneController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.706095, y: 0.61467385, z: -18.253338}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bc3e5cc623e2779ba6a137048b43100, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  useCombinedLoadsInBuilds: 1
+  useCombinedLoadsInEditor: 0
+  onlyAllowOneSceneGroupLoaded: 0
+  pauseTimeScaleDuringTransitions: 0
+  sceneGroups:
+  - name: TravelMuseum
+    loadBehaviour: 1
+    scenes:
+    - sceneName: TravelMuseum
+      startsActive: 1
+    otherGroupsToLoad:
+    - Beach
+    - Forest
+    - Resort
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Resort
+    loadBehaviour: 0
+    scenes:
+    - sceneName: Resort
+      startsActive: 1
+    otherGroupsToLoad:
+    - Mountain
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Beach
+    loadBehaviour: 0
+    scenes:
+    - sceneName: Beach
+      startsActive: 1
+    - sceneName: DiveSite
+      startsActive: 0
+    - sceneName: SunkenShip
+      startsActive: 0
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Mountain
+    loadBehaviour: 0
+    scenes:
+    - sceneName: Mountain
+      startsActive: 1
+    - sceneName: Overlook
+      startsActive: 0
+    - sceneName: Summit
+      startsActive: 0
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Forest
+    loadBehaviour: 0
+    scenes:
+    - sceneName: Forest
+      startsActive: 1
+    - sceneName: Hiking
+      startsActive: 0
+    - sceneName: Geyser
+      startsActive: 0
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: PSVRCalibration
+    loadBehaviour: 0
+    scenes:
+    - sceneName: PSVRCalibration
+      startsActive: 1
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Loading
+    loadBehaviour: 1
+    scenes:
+    - sceneName: Loading
+      startsActive: 1
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Void
+    loadBehaviour: 0
+    scenes:
+    - sceneName: Void
+      startsActive: 1
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}
+  - name: Blank
+    loadBehaviour: 1
+    scenes:
+    - sceneName: Blank
+      startsActive: 1
+    otherGroupsToLoad: []
+    saveFileToLoadOnCleanSave: {fileID: 0}

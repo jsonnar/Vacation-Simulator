@@ -1,0 +1,40 @@
+Shader "Custom/Toon Butterfly Shiny" {
+	Properties {
+		[TCP2HeaderHelp(BASE, Base Properties)] _Color ("Color", Color) = (1,1,1,1)
+		_MainTex ("Main Texture", 2D) = "white" {}
+		[TCP2Separator] [TCP2Header(RAMP SETTINGS)] _RampThreshold ("Ramp Threshold", Range(0, 1)) = 0.2
+		_RampSmooth ("Ramp Smoothing", Range(0.001, 1)) = 0.8
+		[TCP2Separator] [Header(Masks)] [NoScaleOffset] _Mask1 ("Mask 1 (Specular)", 2D) = "white" {}
+		[NoScaleOffset] _Mask2 ("Mask 2 (Emission)", 2D) = "white" {}
+		[TCP2Separator] [TCP2HeaderHelp(EMISSION, Emission)] _EmissionColor ("Emission Color", Color) = (1,1,1,1)
+		[TCP2Separator] [TCP2HeaderHelp(SPECULAR, Specular)] _SpecColor ("Specular Color", Color) = (0.5,0.5,0.5,1)
+		_Shininess ("Shininess", Range(0, 2)) = 0.1
+		_SpecSmooth ("Smoothness", Range(0, 1)) = 0.05
+		[TCP2Separator] [TCP2HeaderHelp(RIM, Rim)] _RimColor ("Rim Color", Color) = (0.8,0.8,0.8,0.6)
+		_RimMin ("Rim Min", Range(0, 1)) = 0.5
+		_RimMax ("Rim Max", Range(0, 1)) = 1
+		[TCP2Separator] [Enum(UnityEngine.Rendering.CullMode)] _Cull ("Cull", Float) = 2
+		_FlapTime ("Flap Time", Float) = 0
+		_FlapAngleRange ("Flap Angle Range", Vector) = (-60,30,0,0)
+		_Axis ("Flap Axis", Vector) = (0,0,1,0)
+		_VertColorScale ("Vert Color Scale", Float) = 0.1
+		[HideInInspector] __dummy__ ("unused", Float) = 0
+	}
+    // Rebuilt from the game's compiled shader (UnityShaderDecompiler output); lighting in Assets/Shader/OwlchemyToon.cginc
+    SubShader {
+        Tags { "RenderType"="Opaque" }
+        LOD 200
+        Cull [_Cull]
+        CGPROGRAM
+        #pragma surface ToonSurf OwlToon finalcolor:ToonFinal exclude_path:deferred exclude_path:prepass
+        #pragma target 3.0
+        #define TOON_SPECULAR
+        #define TOON_SPEC_MASK
+        #define TOON_RIM
+        #define TOON_EMISSION
+        #define TOON_EMISSION_MASK
+        #include "Assets/Shader/OwlchemyToon.cginc"
+        ENDCG
+    }
+    Fallback "Diffuse"
+}
